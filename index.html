@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Hüseyin Şahin Uysal</title>
-<meta name="claude:search" content="Personal academic website and CV of a sports scientist, in Turkish and English. Visitors read about research areas, career and editorial roles, and search or filter the full publication list. The first screen is brick red with a square photo slideshow that can be swiped or paused. Also called an academic homepage, resume or faculty profile.">
+<meta name="claude:search" content="Personal academic website and CV of a sports scientist, in Turkish and English. Visitors read a short biography, career and editorial roles, and search or filter the full publication list. The first screen is brick red with a square photo slideshow that can be swiped or paused. Also called an academic homepage, resume or faculty profile.">
 <meta name="description" content="Dr. Öğr. Üyesi Hüseyin Şahin Uysal, Burdur Mehmet Akif Ersoy Üniversitesi Spor Bilimleri Fakültesi. Yayınlar, editöryal görevler ve özgeçmiş.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
 <style>
@@ -24,8 +24,7 @@ a{color:inherit;text-underline-offset:3px}
 :focus-visible{outline:3px solid currentColor;outline-offset:3px}
 
 header{position:sticky;top:0;z-index:5;background:var(--bg);display:flex;align-items:center;gap:20px;padding:10px max(16px,5vw,calc((100vw - 1240px)/2));border-bottom:1px solid var(--line)}
-.brand{font-weight:750;font-stretch:112%;font-size:19px;line-height:44px;text-decoration:none;flex:none}
-header nav{display:flex;gap:4px;flex:1;justify-content:flex-end}
+header nav{display:flex;gap:4px;flex:1;margin-left:-12px}
 header nav a{text-decoration:none;font-weight:650;font-size:17px;line-height:44px;padding:0 12px;text-align:center}
 header nav a:hover{background:var(--zone)}header nav a[aria-current]{background:var(--track);color:#fff}
 .lang{display:flex;flex:none}
@@ -48,8 +47,8 @@ header nav a:hover{background:var(--zone)}header nav a[aria-current]{background:
 .ctl button{width:48px;height:48px;padding:12px;background:none;color:#fff;border:1px solid #fff;cursor:pointer}.ctl button:hover{background:#fff;color:#8f2d1a}
 .ctl svg{display:block;fill:none;stroke:currentColor;stroke-width:2.5}
 
-.three,.two{display:grid;gap:clamp(28px,4vw,56px);grid-template-columns:repeat(3,minmax(0,1fr))}.two{grid-template-columns:repeat(2,minmax(0,1fr))}
-.three p{margin-top:12px}.two h2{margin-bottom:22px}
+.two{display:grid;gap:clamp(28px,4vw,56px);grid-template-columns:repeat(2,minmax(0,1fr))}
+.about{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:16px 40px}.about h2{margin:0}.about p{font-size:clamp(18px,1.7vw,21px);line-height:1.6;max-width:40em}.dep{white-space:nowrap}.two h2{margin-bottom:22px}
 
 .cv{display:grid;gap:0}.cv+h3{margin-top:40px}.cv li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:12px 40px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}
 .career h3{margin-bottom:14px}.cv strong{font-size:18px}.cv p{color:var(--soft)}
@@ -81,17 +80,17 @@ dt{font-weight:650}dd{margin:4px 0 0;font-size:18px;overflow-wrap:anywhere}
 .social{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:36px;padding-top:16px;border-top:1px solid #fff}.social a{font-weight:650;line-height:44px}
 footer{background:var(--dark);color:#fff;padding:20px max(16px,5vw,calc((100vw - 1240px)/2));font-size:14px}
 
-@media(max-width:820px){.three{grid-template-columns:minmax(0,1fr)}.contact dl{grid-template-columns:minmax(0,1fr);gap:18px}}
-@media(max-width:900px){header{flex-wrap:wrap;gap:8px 12px;top:-62px}.brand{flex:1}.lang{order:1}header nav{order:2;flex:1 0 100%;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}header nav a{font-size:16px;line-height:42px;padding:0 4px;border:1px solid var(--line)}html{scroll-padding-top:116px}}
-@media(max-width:640px){.hero,.two,.cv li{grid-template-columns:minmax(0,1fr)}.yr{grid-template-columns:minmax(0,1fr);gap:14px}.who{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 16px;align-items:center}.who img{width:92px;margin:0}.who h1{font-size:clamp(27px,8vw,36px)}.who p{grid-column:1/-1;font-size:18px}.show{justify-self:stretch;max-width:none}}
+@media(max-width:820px){.contact dl{grid-template-columns:minmax(0,1fr);gap:18px}}
+@media(max-width:900px){header{gap:6px}header nav{margin:0;display:grid;grid-template-columns:repeat(3,auto);gap:6px}header nav a{font-size:16px;line-height:42px;padding:0 2px;border:1px solid var(--line)}.lang{flex-direction:column;gap:6px}.lang button+button{border-left:1px solid var(--ink)}html{scroll-padding-top:116px}}
+@media(max-width:400px){header nav a{font-size:15px}}
+@media(max-width:640px){.hero,.two,.about,.cv li{grid-template-columns:minmax(0,1fr)}.yr{grid-template-columns:minmax(0,1fr);gap:14px}.who{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 16px;align-items:center}.who img{width:92px;margin:0}.who h1{font-size:clamp(27px,8vw,36px)}.who p{grid-column:1/-1;font-size:18px}.show{justify-self:stretch;max-width:none}}
 @media(prefers-reduced-motion:reduce){html,#strip{scroll-behavior:auto}}
 @media print{header,.tools,#found,.show{display:none}.hero,.contact,footer{background:none;color:#000}.hero{display:block}.band{padding-block:14px}body{font-size:12px}.cv li,.yr li{break-inside:avoid}}
 </style>
 </head>
 <body>
 <header>
-<a class="brand" href="#top">H. Ş. Uysal</a>
-<nav aria-label="Menü"><a href="#research"><span class="tr" lang="tr">Araştırma</span><span class="en" lang="en">Research</span></a><a href="#career"><span class="tr" lang="tr">Özgeçmiş</span><span class="en" lang="en">Career</span></a><a href="#publications"><span class="tr" lang="tr">Yayınlar</span><span class="en" lang="en">Publications</span></a><a href="#service"><span class="tr" lang="tr">Editörlük</span><span class="en" lang="en">Editorial</span></a><a href="#training"><span class="tr" lang="tr">Eğitimler</span><span class="en" lang="en">Training</span></a><a href="#contact"><span class="tr" lang="tr">İletişim</span><span class="en" lang="en">Contact</span></a></nav>
+<nav aria-label="Menü"><a href="#about"><span class="tr" lang="tr">Hakkında</span><span class="en" lang="en">About</span></a><a href="#career"><span class="tr" lang="tr">Özgeçmiş</span><span class="en" lang="en">Career</span></a><a href="#publications"><span class="tr" lang="tr">Yayınlar</span><span class="en" lang="en">Publications</span></a><a href="#service"><span class="tr" lang="tr">Editörlük</span><span class="en" lang="en">Editorial</span></a><a href="#training"><span class="tr" lang="tr">Eğitimler</span><span class="en" lang="en">Training</span></a><a href="#contact"><span class="tr" lang="tr">İletişim</span><span class="en" lang="en">Contact</span></a></nav>
 <div class="lang"><button id="lang-tr" type="button" aria-label="Türkçe" aria-pressed="true">TR</button><button id="lang-en" type="button" aria-label="English" aria-pressed="false">EN</button></div>
 </header>
 <main>
@@ -99,7 +98,7 @@ footer{background:var(--dark);color:#fff;padding:20px max(16px,5vw,calc((100vw -
 <div class="who">
 <img src="photo.png" width="280" height="280" alt="Hüseyin Şahin Uysal">
 <h1>Hüseyin Şahin Uysal</h1>
-<p><span class="tr" lang="tr">Doktor Öğretim Üyesi, Antrenörlük Eğitimi Bölümü</span><span class="en" lang="en">Assistant Professor, Department of Coaching Education</span><br><span class="tr" lang="tr">Burdur Mehmet Akif Ersoy Üniversitesi</span><span class="en" lang="en">Burdur Mehmet Akif Ersoy University</span></p>
+<p><span class="tr" lang="tr">Doktor Öğretim Üyesi</span><span class="en" lang="en">Assistant Professor</span><br><span class="dep"><span class="tr" lang="tr">Antrenörlük Eğitimi Bölümü</span><span class="en" lang="en">Department of Coaching Education</span></span><br><span class="tr" lang="tr">Burdur Mehmet Akif Ersoy Üniversitesi</span><span class="en" lang="en">Burdur Mehmet Akif Ersoy University</span></p>
 </div>
 <div class="show">
 <ul id="strip" tabindex="0" aria-label="Fotoğraflar">
@@ -116,13 +115,9 @@ footer{background:var(--dark);color:#fff;padding:20px max(16px,5vw,calc((100vw -
 </div>
 </section>
 
-<section class="band" id="research">
-<h2><span class="tr" lang="tr">Araştırma alanları</span><span class="en" lang="en">Research areas</span></h2>
-<div class="three">
-<div><h3><span class="tr" lang="tr">Kuvvet, sürat ve sıçrama antrenmanı</span><span class="en" lang="en">Strength, speed and jump training</span></h3><p><span class="tr" lang="tr">Kompleks, kontrast ve pliometrik antrenman; sürat, çeviklik ve çabukluk çalışmaları; aktivasyon sonrası performans artışı. Çalışmaların bir bölümü futbolcular ve basketbolcularla.</span><span class="en" lang="en">Complex, contrast and plyometric training; speed, agility and quickness work; post-activation performance enhancement. Some of this work is with soccer and basketball players.</span></p></div>
-<div><h3><span class="tr" lang="tr">Performans ölçümü ve yazılım</span><span class="en" lang="en">Performance testing and software</span></h3><p><span class="tr" lang="tr">Yön değiştirme süratini ve sıçramayı ölçen mobil uygulamaların geçerlik ve güvenirliği. Bu alanda geliştirilen araçlar: R için SPOTY paketi ve web tabanlı JumpCalc.</span><span class="en" lang="en">Validity and reliability of mobile apps that measure change of direction speed and jumping. Tools developed in this area: the SPOTY package for R and the web-based JumpCalc.</span></p></div>
-<div><h3><span class="tr" lang="tr">Araştırma sentezi</span><span class="en" lang="en">Research synthesis</span></h3><p><span class="tr" lang="tr">Sistematik derleme, üç düzeyli meta-analiz ve bibliyometrik analiz. TESTEX kalite değerlendirme ölçütlerinin Türkçeye uyarlanması da bu çalışmalar arasında.</span><span class="en" lang="en">Systematic reviews, three-level meta-analysis and bibliometric analysis, including the Turkish adaptation of the TESTEX quality criteria.</span></p></div>
-</div>
+<section class="band about" id="about">
+<h2><span class="tr" lang="tr">Hakkında</span><span class="en" lang="en">About</span></h2>
+<p><span class="tr" lang="tr">Burdur Mehmet Akif Ersoy Üniversitesi Antrenörlük Eğitimi Bölümünde doktor öğretim üyesiyim. Beşiktaş altyapısında futbol oynadım, Sakarya Üniversitesinde beden eğitimi ve spor öğretmenliği okudum, doktoramı 2025'te tamamladım. Kuvvet ve sürat antrenmanlarının sıçrama, sprint ve yön değiştirme performansına etkisini inceliyorum. Saha testlerinin geçerlik ve güvenirliği de çalışma konularım arasında; R için SPOTY paketini ve web tabanlı JumpCalc uygulamasını bu alanda geliştirdik. 2025'ten beri Limerick Üniversitesi Spor ve İnsan Performansı Araştırma Merkezinin araştırmacı üyesiyim.</span><span class="en" lang="en">I am an assistant professor in the Department of Coaching Education at Burdur Mehmet Akif Ersoy University. I played football in the Beşiktaş academy, studied physical education and sports teaching at Sakarya University, and completed my doctorate in 2025. I examine how strength and speed training affect jump, sprint and change of direction performance. I also work on the validity and reliability of field tests, an area in which we developed the SPOTY package for R and the web-based JumpCalc application. Since 2025 I have been an affiliate member of the Sport and Human Performance Research Centre at the University of Limerick.</span></p>
 </section>
 
 <section class="band zone career" id="career">
