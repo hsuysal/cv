@@ -8,7 +8,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ page.title | escape }}</title>
-<meta name="claude:search" content="A blog post on an academic sports science website. It has a very large condensed title on near-black, readable text, share links and a box for copying the citation. Also called an article or research summary.">
+<meta name="claude:search" content="A blog post on an academic sports science website. It has a very large condensed title on near-black, with readable text and share links{% if page.makale %}, and a box for copying the citation of the paper{% endif %}. Also called an article or research summary.">
 <meta name="description" content="{{ page.description | escape }}">
 <meta name="author" content="Hüseyin Şahin Uysal">
 {% if page.published == false %}<meta name="robots" content="noindex">{% endif %}
@@ -40,19 +40,15 @@
 <h1>{{ page.title | escape }}</h1>
 <p class="lead">{{ page.description | escape }}</p>
 {{ content }}
-<section class="cite">
 {% if page.makale %}
+<section class="cite">
 <h2>{% if en %}Cite the paper{% else %}Bu makaleye atıf yapın{% endif %}</h2>
 {% if kimlik %}<p id="apa">{{ kimlik.apa }}</p>
 <details><summary>BibTeX</summary><pre id="bib">{{ kimlik.bibtex | escape }}</pre></details>
 <div class="pick"><button type="button" data-copy="apa">{% if en %}Copy APA{% else %}APA kopyala{% endif %}</button><button type="button" data-copy="bib">{% if en %}Copy BibTeX{% else %}BibTeX kopyala{% endif %}</button><a class="btn" href="https://doi.org/{{ page.makale }}">{% if en %}Open the paper{% else %}Makaleyi aç{% endif %}</a></div>
 {% else %}<p><a href="https://doi.org/{{ page.makale }}">https://doi.org/{{ page.makale }}</a></p>{% endif %}
-{% else %}
-<h2>{% if en %}Cite this post{% else %}Bu yazıyı kaynak gösterin{% endif %}</h2>
-<p id="apa">Uysal, H. Ş. ({% if en %}{{ page.date | date: "%Y, %B %-d" }}{% else %}{{ page.date | date: "%Y" }}, {% assign g = page.date | date: "%Y" | prepend: " " %}{% capture t %}{% include tarih.html d=page.date dil=page.dil %}{% endcapture %}{{ t | replace: g, "" }}{% endif %}). {% assign son = page.title | slice: -1 %}<em>{{ page.title | escape }}</em>{% unless son == "?" or son == "!" %}.{% endunless %} {{ adres }}</p>
-<div class="pick"><button type="button" data-copy="apa">{% if en %}Copy{% else %}Kopyala{% endif %}</button></div>
-{% endif %}
 </section>
+{% endif %}
 <p class="share">{% assign u = adres | url_encode %}{% assign b = page.title | url_encode %}{% if en %}Share:{% else %}Paylaş:{% endif %} <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ u }}">LinkedIn</a> <a href="https://twitter.com/intent/tweet?url={{ u }}&amp;text={{ b }}">X</a> <a href="https://wa.me/?text={{ b }}%20{{ u }}">WhatsApp</a></p>
 </article>
 {%- assign ayni = site.posts | where: "dil", page.dil | where: "kategori", page.kategori -%}
