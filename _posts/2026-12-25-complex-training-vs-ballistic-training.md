@@ -6,7 +6,6 @@ dil: en
 ceviri: kompleks-antrenman-mi-balistik-antrenman-mi
 makale: 10.1007/s40279-026-02395-7
 gorsel: blog/kompleks-en.jpg
-published: false
 ---
 Complex training combines traditional resistance exercise and ballistic exercise in one session, for example a set of squats followed by squat jumps. Ballistic training uses explosive movements only. Does adding the heavy load bring anything extra?
 

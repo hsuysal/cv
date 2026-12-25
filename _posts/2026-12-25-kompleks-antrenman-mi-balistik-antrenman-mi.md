@@ -6,7 +6,6 @@ dil: tr
 ceviri: complex-training-vs-ballistic-training
 makale: 10.1007/s40279-026-02395-7
 gorsel: blog/kompleks-tr.jpg
-published: false
 ---
 Kompleks antrenman, geleneksel direnç egzersizi ile balistik egzersizi aynı seansta birleştirir. Skuat setinin ardından yapılan squat jump buna örnektir. Balistik antrenmanda ise yalnızca patlayıcı hareketler bulunur. Peki ağır yükü seansa eklemek ek bir kazanç sağlıyor mu?
 
