@@ -1,3 +1,10 @@
+---
+title: "Sistematik derleme ile meta-analiz aynı şey mi?"
+description: "Biri soruyu yanıtlama yöntemi, diğeri istatistiksel bir araç. İkisini ayırmak, bir derlemeyi okurken neye bakacağınızı da belirler."
+kategori: Sistematik derleme
+dil: tr
+published: false
+---
 Bu iki terim çoğu zaman birbirinin yerine kullanılıyor, oysa farklı şeyleri anlatıyorlar. Sistematik derleme, bir araştırma sorusuna ait çalışmaları önceden belirlenmiş kurallarla arama, seçme ve değerlendirme yöntemidir. Meta-analiz ise seçilen çalışmaların sonuçlarını sayısal olarak birleştiren istatistiksel analizdir.
 
 ## Biri olmadan diğeri olur mu?

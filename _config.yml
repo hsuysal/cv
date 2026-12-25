@@ -1,0 +1,10 @@
+title: Hüseyin Şahin Uysal
+url: https://hsuysal.github.io
+baseurl: /cv
+timezone: Europe/Istanbul
+future: true
+permalink: /blog/:title.html
+exclude: [BLOG-NASIL-YAZILIR.md, .vscode, IMG_0178.png, style.css]
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: yazi, dil: tr}

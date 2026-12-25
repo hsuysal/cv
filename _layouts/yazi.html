@@ -1,0 +1,76 @@
+{%- assign en = false -%}{%- if page.dil == 'en' -%}{%- assign en = true -%}{%- endif -%}
+{%- assign adres = page.url | absolute_url -%}
+{%- assign gorsel = page.gorsel | default: "paylasim.jpg" -%}
+{%- assign kimlik = site.data.makaleler[page.makale] -%}
+<!DOCTYPE html>
+<html lang="{{ page.dil }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{ page.title | escape }}</title>
+<meta name="claude:search" content="A blog post on an academic sports science website. It has a very large condensed title on near-black, readable text, share links and a box for copying the citation. Also called an article or research summary.">
+<meta name="description" content="{{ page.description | escape }}">
+<meta name="author" content="Hüseyin Şahin Uysal">
+{% if page.published == false %}<meta name="robots" content="noindex">{% endif %}
+<link rel="canonical" href="{{ adres }}">
+{% if page.ceviri %}<link rel="alternate" hreflang="{{ page.dil }}" href="{{ adres }}">
+<link rel="alternate" hreflang="{% if en %}tr{% else %}en{% endif %}" href="{{ page.ceviri | prepend: '/blog/' | append: '.html' | absolute_url }}">{% endif %}
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="{{ site.title }}">
+<meta property="og:title" content="{{ page.title | escape }}">
+<meta property="og:description" content="{{ page.description | escape }}">
+<meta property="og:url" content="{{ adres }}">
+<meta property="og:image" content="{{ gorsel | prepend: '/' | absolute_url }}">
+<meta property="og:locale" content="{% if en %}en_GB{% else %}tr_TR{% endif %}">
+<meta property="article:published_time" content="{{ page.date | date_to_xmlschema }}">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BlogPosting","headline":{{ page.title | jsonify }},"description":{{ page.description | jsonify }},"inLanguage":"{{ page.dil }}","datePublished":"{{ page.date | date_to_xmlschema }}","image":"{{ gorsel | prepend: '/' | absolute_url }}","mainEntityOfPage":"{{ adres }}","author":{"@type":"Person","name":"Hüseyin Şahin Uysal","url":"{{ '/' | absolute_url }}","sameAs":["https://scholar.google.com.tr/citations?user=yhHKbNYAAAAJ","https://www.researchgate.net/profile/Huseyin-Uysal-2"]}{% if page.makale %},"citation":{"@type":"ScholarlyArticle","@id":"https://doi.org/{{ page.makale }}"{% if kimlik %},"name":{{ kimlik.baslik | jsonify }}{% endif %}}{% endif %}}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Manrope:wght@400..800&display=swap">
+<link rel="stylesheet" href="../site.css">
+</head>
+<body>
+<header>
+<div class="lang">{% if page.ceviri %}<a href="{% if en %}{{ page.ceviri }}.html{% else %}#{% endif %}" lang="tr" aria-label="Türkçe"{% unless en %} aria-current="true"{% endunless %}>TR</a><a href="{% if en %}#{% else %}{{ page.ceviri }}.html{% endif %}" lang="en" aria-label="English"{% if en %} aria-current="true"{% endif %}>EN</a>{% endif %}</div>
+<nav aria-label="{% if en %}Menu{% else %}Menü{% endif %}">{% if en %}<a href="../index.html#home">Home</a><a href="../index.html#blog" aria-current="page">Blog</a><a href="../index.html#about">About</a><a href="../index.html#publications">Publications</a><a href="../index.html#training">Training</a><a href="../index.html#contact">Contact</a>{% else %}<a href="../index.html#home">Ana sayfa</a><a href="../index.html#blog" aria-current="page">Blog</a><a href="../index.html#about">Hakkımda</a><a href="../index.html#publications">Yayınlar</a><a href="../index.html#training">Eğitimler</a><a href="../index.html#contact">İletişim</a>{% endif %}</nav>
+</header>
+<main class="page">
+<a class="back" href="../index.html#blog">{% if en %}All posts{% else %}Tüm yazılar{% endif %}</a>
+<article>
+<p class="meta">{{ page.kategori | escape }}, <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{% include tarih.html d=page.date dil=page.dil %}</time>{% if page.published == false %} <span class="draft">{% if en %}Draft{% else %}Taslak{% endif %}</span>{% endif %}</p>
+<h1>{{ page.title | escape }}</h1>
+<p class="lead">{{ page.description | escape }}</p>
+{{ content }}
+<section class="cite">
+{% if page.makale %}
+<h2>{% if en %}Cite the paper{% else %}Bu makaleye atıf yapın{% endif %}</h2>
+{% if kimlik %}<p id="apa">{{ kimlik.apa }}</p>
+<details><summary>BibTeX</summary><pre id="bib">{{ kimlik.bibtex | escape }}</pre></details>
+<div class="pick"><button type="button" data-copy="apa">{% if en %}Copy APA{% else %}APA kopyala{% endif %}</button><button type="button" data-copy="bib">{% if en %}Copy BibTeX{% else %}BibTeX kopyala{% endif %}</button><a class="btn" href="https://doi.org/{{ page.makale }}">{% if en %}Open the paper{% else %}Makaleyi aç{% endif %}</a></div>
+{% else %}<p><a href="https://doi.org/{{ page.makale }}">https://doi.org/{{ page.makale }}</a></p>{% endif %}
+{% else %}
+<h2>{% if en %}Cite this post{% else %}Bu yazıyı kaynak gösterin{% endif %}</h2>
+<p id="apa">Uysal, H. Ş. ({% if en %}{{ page.date | date: "%Y, %B %-d" }}{% else %}{{ page.date | date: "%Y" }}, {% assign g = page.date | date: "%Y" | prepend: " " %}{% capture t %}{% include tarih.html d=page.date dil=page.dil %}{% endcapture %}{{ t | replace: g, "" }}{% endif %}). {% assign son = page.title | slice: -1 %}<em>{{ page.title | escape }}</em>{% unless son == "?" or son == "!" %}.{% endunless %} {{ adres }}</p>
+<div class="pick"><button type="button" data-copy="apa">{% if en %}Copy{% else %}Kopyala{% endif %}</button></div>
+{% endif %}
+</section>
+<p class="share">{% assign u = adres | url_encode %}{% assign b = page.title | url_encode %}{% if en %}Share:{% else %}Paylaş:{% endif %} <a href="https://www.linkedin.com/sharing/share-offsite/?url={{ u }}">LinkedIn</a> <a href="https://twitter.com/intent/tweet?url={{ u }}&amp;text={{ b }}">X</a> <a href="https://wa.me/?text={{ b }}%20{{ u }}">WhatsApp</a></p>
+</article>
+{%- assign ayni = site.posts | where: "dil", page.dil | where: "kategori", page.kategori -%}
+{%- if ayni.size > 1 -%}<section class="blk"><h2>{% if en %}More on this topic{% else %}Aynı konuda{% endif %}</h2><div class="posts">{% assign s = 0 %}{% for p in ayni %}{% if p.url != page.url and s < 2 %}{% include kart.html p=p yol="" %}{% assign s = s | plus: 1 %}{% endif %}{% endfor %}</div></section>{%- endif -%}
+</main>
+<footer>© {{ site.time | date: "%Y" }} Hüseyin Şahin Uysal</footer>
+<script>
+{
+// Ana sayfaya dönünce menü aynı dilde açılsın
+try{localStorage.setItem('lang',document.documentElement.lang)}catch{}
+const done=document.documentElement.lang==='en'?'Copied':'Kopyalandı';
+document.querySelectorAll('[data-copy]').forEach(b=>{const old=b.textContent;b.addEventListener('click',async()=>{
+  const e=document.getElementById(b.dataset.copy);
+  try{await navigator.clipboard.writeText(e.textContent.trim());b.textContent=done;setTimeout(()=>b.textContent=old,1800)}
+  catch{const d=e.closest('details');if(d)d.open=true;getSelection().selectAllChildren(e)}
+})});
+document.querySelectorAll('article table').forEach(t=>{const d=document.createElement('div');d.className='scroll';t.replaceWith(d);d.append(t)});
+}
+</script>
+</body>
+</html>

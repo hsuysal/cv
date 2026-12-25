@@ -1,0 +1,1 @@
+{%- if include.dil == 'en' -%}{{ include.d | date: "%-d %B %Y" }}{%- else -%}{%- assign aylar = "Ocak,Şubat,Mart,Nisan,Mayıs,Haziran,Temmuz,Ağustos,Eylül,Ekim,Kasım,Aralık" | split: "," -%}{%- assign m = include.d | date: "%-m" | minus: 1 -%}{{ include.d | date: "%-d" }} {{ aylar[m] }} {{ include.d | date: "%Y" }}{%- endif -%}

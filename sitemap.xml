@@ -1,0 +1,7 @@
+---
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>{{ '/' | absolute_url }}</loc></url>
+{% for p in site.posts %}{% unless p.published == false %}<url><loc>{{ p.url | absolute_url }}</loc><lastmod>{{ p.date | date: "%Y-%m-%d" }}</lastmod></url>
+{% endunless %}{% endfor %}</urlset>
