@@ -1,819 +1,182 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="tr">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title data-key="header_name">Hüseyin Şahin Uysal</title>
-    <link rel="stylesheet" href="style.css" />
-    <!-- Font Awesome -->
-    <link
-      rel="stylesheet"
-      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css"
-    />
-  </head>
-  <body>
-    <header class="header">
-      <!-- Geliştirilmiş Dil Seçimi Alanı -->
-      <div class="language-toggle">
-        <button id="btn-tr" class="lang-btn active" data-lang="tr">TR</button>
-        <button id="btn-en" class="lang-btn" data-lang="en">ENG</button>
-      </div>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hüseyin Şahin Uysal</title>
+<meta name="claude:search" content="Personal academic website and CV of a sports scientist, in Turkish and English. Visitors read about research areas, career and editorial roles, and search or filter the full publication list. The first screen shows a brick-red running track curving around a portrait. Also called an academic homepage, resume or faculty profile.">
+<meta name="description" content="Dr. Öğr. Üyesi Hüseyin Şahin Uysal, Burdur Mehmet Akif Ersoy Üniversitesi Spor Bilimleri Fakültesi. Yayınlar, editöryal görevler ve özgeçmiş.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#171312);--ink:light-dark(#1f1917,#f4eeeb);--soft:light-dark(#625753,#b9aca6);--line:light-dark(#ddd4d0,#3d3330);--red:light-dark(#a93822,#ff9a82);--track:light-dark(#a93822,#8a2d1b);--dark:light-dark(#241c1a,#0e0b0a);--zone:light-dark(#f6efec,#211b19)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:76px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Archivo,"Helvetica Neue",Arial,sans-serif;overflow-x:clip}
+html[lang=tr] .en,html[lang=en] .tr{display:none}
+.band{padding:clamp(44px,6vw,88px) max(16px,5vw,calc((100vw - 1240px)/2))}
+.zone{background:var(--zone)}
+h1,h2,h3,h4,p,ul{margin:0}ul{padding:0;list-style:none}
+h1,h2{font-stretch:112%;font-weight:750;line-height:1.05;letter-spacing:-.015em;text-wrap:balance}
+h1{font-size:clamp(36px,5vw,52px)}h2{font-size:clamp(30px,3.6vw,42px);margin-bottom:clamp(24px,3vw,40px)}
+h3{font-size:21px;line-height:1.25}
+a{color:inherit;text-underline-offset:3px}
+:focus-visible{outline:3px solid currentColor;outline-offset:3px}
 
-      <!-- Fotoğraf Ekleme -->
-      <img
-        src="IMG_0178.png"
-        alt="Hüseyin Şahin Uysal Fotoğrafı"
-        class="profile-photo"
-      />
-      <h1 data-key="header_name">Hüseyin Şahin UYSAL</h1>
-      <p data-key="header_title">Dr. Öğr. Üyesi</p>
-    </header>
+header{position:sticky;top:0;z-index:5;background:var(--track);color:#fff;display:flex;align-items:center;gap:20px;padding:8px max(16px,5vw,calc((100vw - 1240px)/2))}
+header nav{display:flex;gap:22px;overflow-x:auto;flex:1;scrollbar-width:none}
+header nav a{flex:none;text-decoration:none;font-weight:550;line-height:44px}header nav a:hover{text-decoration:underline}
+.lang{display:flex;flex:none}
+.lang button{font:inherit;font-weight:650;color:#fff;background:none;border:1px solid #fff;height:44px;width:46px;cursor:pointer}
+.lang button+button{border-left:0}.lang [aria-pressed=true]{background:#fff;color:#a93822}
 
-    <section class="section">
-      <h2 data-key="experience_heading">Deneyim</h2>
-      <p data-key="experience1_text"></p>
-      <p data-key="experience_text"></p>
-      <p data-key="experience_limerick"></p>
-    </section>
+.hero{background:var(--track);color:#fff;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(20px,4vw,56px);align-items:center;overflow:clip;padding-block:clamp(28px,4vw,56px)}
+.hero p{font-size:18px;max-width:34em;margin-top:18px}.hero .job{font-size:20px;font-weight:600;line-height:1.4}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.act a{min-height:48px;padding:11px 20px;border:1px solid #fff;font-weight:650;text-decoration:none}
+.act a:first-child{background:#fff;color:#8f2d1a}.act a:hover{text-decoration:underline}
+.hero svg{width:100%;overflow:visible;display:block}
+.lanes path{fill:none;stroke:#fff;stroke-width:3}.nums text{fill:#fff;font-weight:700;font-size:20px}
+.cnt text{fill:#fff}
 
-    <section class="section">
-      <h2 data-key="editorial_heading">Editöryal Görevler</h2>
-      <ul data-key="editorial_list">
-        <li data-key="editorial_item_1"></li>
-        <li data-key="editorial_item_2"></li>
-        <li data-key="editorial_item_3"></li>
-      </ul>
-    </section>
+.figs{background:var(--dark);color:#fff;padding-block:26px;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}
+.figs b{display:block;font-size:clamp(34px,4vw,48px);font-stretch:112%;line-height:1.1}
 
-    <section class="section">
-      <h2 data-key="education_heading">Eğitim Bilgileri</h2>
-      <ul data-key="education_list">
-        <li>
-          Burdur Mehmet Akif Ersoy Üniversitesi, Beden Eğitimi ve Spor Öğretimi
-          Doktora (2021-2025)
-        </li>
-        <li>
-          Afyon Kocatepe Üniversitesi, Bilgisayar Programcılığı Ön Lisans
-          (2022-2024)
-        </li>
-        <li>
-          Burdur Mehmet Akif Ersoy Üniversitesi, Beden Eğitimi ve Spor Öğretimi
-          Yüksek Lisans (2019-2021)
-        </li>
-        <li>
-          Sakarya Üniversitesi, Spor Bilimleri Fakültesi, Beden Eğitimi ve Spor
-          Öğretmenliği Bölümü (2015-2019)
-        </li>
-      </ul>
-    </section>
+.three,.two{display:grid;gap:clamp(28px,4vw,56px);grid-template-columns:repeat(3,minmax(0,1fr))}.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.three p{margin-top:12px}.two h2{margin-bottom:22px}
 
-    <section class="section">
-      <h2 data-key="contact_heading">İletişim Bilgileri</h2>
-      <p><i class="fas fa-phone-alt"></i> +90 248 213 14 25</p>
-      <p><i class="fas fa-envelope"></i> hsuysal@mehmetakif.edu.tr</p>
-      <p>
-        <i class="fas fa-map-marker-alt"></i> Antalya Burdur Yolu, 15030
-        Yakaköy/Burdur Merkez/Burdur
-      </p>
-    </section>
+.cv{display:grid;gap:0}.cv+h3{margin-top:40px}.cv li{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:12px 40px;align-items:center;padding:16px 0;border-top:1px solid var(--line)}
+.career h3{margin-bottom:14px}.cv strong{font-size:18px}.cv p{color:var(--soft)}
+.lane{position:relative;height:50px}
+.lane::before{content:"";position:absolute;inset:0 0 auto;height:22px;border-block:1px solid var(--line)}
+.lane i{position:absolute;top:0;height:22px;background:var(--ink)}.lane i.on{background:var(--track)}
+.lane small{position:absolute;bottom:0;right:0;font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
 
-    <section class="section">
-      <h2 data-key="scientific_heading">Bilimsel Faaliyetler</h2>
-      <h3 data-key="international_articles">Makaleler (Uluslararası)</h3>
-      <ol>
-         <li>
-            Thapa, R. K., Bagchi, A., Uysal, H. Ş., Talukdar, K., Afonso, J., & Ramirez-Campillo, R. (2026). Effects of Complex Training Versus Ballistic Training on Physical Fitness Abilities of Athletes and Healthy Individuals: A Systematic Review with Meta-analysis.
-            <em>Sports Medicine</em>, 1-22. (SCI-E)
-          </li>
-          <li>
-            Alghosi, M., Khazanin, H., Faraji, S., Uysal, H. Ş., Daneshmandi, H., Majelan, A. S., ... & Rossettini, G. (2026). The effect of FallProof exercise programs on balance, fear of falling and quality of life in older adults: a systematic review with meta-analysis.
-            <em>BMC Geriatrics</em>. (SCI-E)
-          </li>
-            <li>
-              Devrilmez, M., Soslu, R., Devrilmez, E., Uysal, A., Özer, Ö., Akgül, M. Ş., ... & Uysal, H. Ş. (2026). Perceptual–motor performance and neural conduction asymmetries in elite basketball players.
-              <em>BMC Sports Science, Medicine and Rehabilitation</em>. (SCI-E)
-            </li>
-        <li>
-          Korkmaz, S., Uysal, H. Ş., Antohe, B., & Panaet, E. A. (2026). Global
-          map of tennis elbow literature: A bibliometric analysis supported with
-          statistical methods.
-          <em>Journal of Human Sport and Exercise</em>, 21(1), 227-245. (ESCI)
-        </li>
-        <li>
-          Bacak, Ç., Uysal, S. N., Say Şahin, D., Dalkıran, O., Korkmaz, S.,
-          Yılmaz, E. B., & Uysal, H. Ş. (2026). Modeling environmental, social,
-          and psychological barriers to physical activity in older adults with
-          low physical activity: A principal component analysis.
-          <em>Educational Gerontology</em>, 1-17. (SSCI)
-        </li>
-        <li>
-          Kambitta Valappil, I. N., Govindasamy, K., Vasanthi, G., Elayaraja,
-          M., Clark, C. C., Parpa, K., ... & Granacher, U. (2025). Effects of
-          the FIFA 11+ Program on Physical Fitness in Youth and Adult Soccer
-          Players: A Systematic Review and Meta-analysis.
-          <em>Sports Medicine</em>, 1-21. (SCI-E)
-        </li>
-        <li>
-          Korkmaz, S., Thapa, R. K., Relph, N., Çalık, İ., & Uysal, H. Ş.
-          (2025). Thermal imaging responses of lower-limb muscles following
-          anaerobic testing in male soccer players: A time-series approach.
-          <em>PLOS One</em>, 20(10), e0331102. (SCI-E Q2)
-        </li>
-        <li>
-          Thapa, R. K., Raizada, S., Uysal, H. Ş., Lim, J., Clemente, F. M., &
-          Ramirez-Campillo, R. (2025). Effects of Complex Training on Physical
-          Fitness Measures of Female Participants: A Systematic Review With
-          Meta-Analysis.
-          <em>Women in Sport and Physical Activity Journal</em>, 33(1). (ESCI,
-          COPUS)
-        </li>
-        <li>
-          Uysal, S. N., Dalkıran, O., Uysal, H. Ş., Clark, C., & Zammitti, A.
-          (2025). Modeling the Factors Affecting the Career Planning Process of
-          Sports Science Faculty Student-Athletes in Türkiye: Principal
-          Component Analysis Approach.
-          <em>Pamukkale Journal of Sport Sciences</em>, 16(3), 731-755. (Scopus)
-        </li>
-        <li>
-          Akgül, M. Ş., Uysal, H. Ş., Keskin, N. K., Çetin, T., Başdemirci, M.,
-          Akgül, M. N., ... & Soslu, R. (2025). Effects of Blood Flow
-          Restriction Resistance Exercise Versus Traditional Resistance Exercise
-          in Voluntary Exhaustion on Quadriceps Muscle Adaptations in Untrained
-          Young Males: A Randomized Trial. <em> Medicina </em>, 61(5), 804.
-          (SCI-E Q1)
-        </li>
-        <li>
-          Uysal, H. Ş., Korkmaz, S., Sen, S., Thapa, R. K., & Pojskic, H.
-          (2025). Effect of Speed, Agility, and Quickness Training on Linear
-          Sprint, Jump, and Change of Direction Speed Performance in Soccer
-          Players: A Systematic Review and Three-Level Meta-Analysis.
-          <em>Strength & Conditioning Journal</em>, 47(2), 184-204. (SCI-E Q2)
-        </li>
-        <li>
-          Rad, N. F., Alimoradi, M., Antohe, B., Uysal, H. Ş., Korkmaz, S.,
-          Relph, N., & Mohammadian, Z. (2025). Modelling of ankle joint range of
-          motion and landing quality scores in female soccer players with
-          quantile regression approach.
-          <em>PLOS One</em>, 20(6), e0325180. (SCI-E Q2)
-        </li>
-        <li>
-          Balint, N. T., Antohe, B. A., Uysal, H. S., Cristuță, A. M., & Rață,
-          M. (2024). Relationship between Spinal Range of Motion and Functional
-          Tests in University Students: The Role of Demographic Factors.
-          <em>Healthcare</em>, 12(10), 1029. (SSCI Q2)
-        </li>
-        <li>
-          Uysal, H. Ş., Korkmaz, S., & Aksakallı, O. (2024). The effect of
-          six-week bodyweight high-intensity interval training on the
-          performance of young female athletes.
-          <em
-            >Mehmet Akif Ersoy University Journal of Health Sciences
-            Institute</em
-          >, 12(1), 15-25. (DOAJ)
-        </li>
-        <li>
-          Antohe, B. A., Alshana, O., Uysal, H. Ş., Rață, M., Iacob, G. S., &
-          Panaet, E. A. (2024). Effects of Myofascial Release Techniques on
-          Joint Range of Motion of Athletes: A Systematic Review and
-          Meta-Analysis of Randomized Controlled Trials. <em>Sports</em>, 12(5),
-          132. (Scopus Q1)
-        </li>
-        <li>
-          Karafil, A. Y., & Uysal, H. Ş. (2024). Investigation of factors
-          contributing to university students' addiction to esports games.
-          <em>Acta Gymnica</em>,54, e20204.002 (ESCI).
-        </li>
-        <li>
-          Thapa, R. K., Uysal, H. Ş., Clemente, F. M., Afonso, J., &
-          Ramirez-Campillo, R. (2024). Effects of complex training compared to
-          resistance training alone on physical fitness of healthy individuals:
-          A systematic review with meta-analysis.
-          <em>Journal of Sports Sciences</em>, 42(14), 1367-1389. (SCI-E Q2)
-        </li>
-        <li>
-          Buyukcelebi, H., Sahin, F. N., Acak, M., Uysal, H. Ş., Sari, C.,
-          Erkan, D., ... & Karayigit, R. (2024). Changes in Defensive Variables
-          Determining Success in the NBA over the Last 10 Years.
-          <em>Applied Sciences</em>, 14(15), 6696. (SCI-E Q1)
-        </li>
-        <li>
-          Akgül, M. Ş., Tohănean, D. I., Akçay, N., Păun, L. I., Çetin, T.,
-          Uysal, H. Ş., & Alexe, C. I. (2024). Effects of Different Intensities
-          of Post-Activation Performance Enhancement Protocols on Repeated
-          Sprint Ability in Male Soccer Players: A Randomized Crossover Trial.
-          <em> Applied Sciences</em>, 14(23), 11269. (SCI-E Q1)
-        </li>
-        <li>
-          Uysal, H. Ş., Ojeda-Aravena, A., Ulaş, M., Báez-San Martín, E., &
-          Ramírez-Campillo, R. (2023). Validity, reliability, and sensitivity of
-          mobile applications to assess change of direction speed.
-          <em>Journal of Human Kinetics, 87</em>, 217. (SCI- Q2)
-        </li>
-        <li>
-          Antohe, B. A., Uysal, H. Ş., Panaet, A. E., Iacob, G. S., & Rață, M.
-          (2023). The relationship between magnetic resonance imaging and
-          functional tests assessment in patients with lumbar disk hernia.
-          <em>Healthcare, 11</em> (19), 2669. (SCI- Q2)
-        </li>
-        <li>
-          Çağlın, E. T., Damat, M., Uysal, H. Ş., Korkmaz, S., & Antohe, B. A.
-          (2023). Effect of joint distraction exercises with elastic band during
-          warm-up on maximum strength performance in male bodybuilders: A
-          cross-sectional study. <em>European Journal Of Human Movement</em>,
-          50, 19-30. (ESCI)
-        </li>
-        <li>
-          Uysal, H. Ş., Dalkıran, O., Korkmaz, S., Akyıldız, Z., Nobari, H., &
-          Clemente, F. M. (2023). The Effect of Combined Strength Training on
-          Vertical Jump Performance in Young Basketball Players: A Systematic
-          Review and Meta-analysis. <em>Strength & Conditioning Journal</em>,
-          10-1519. (SCI - Q3)
-        </li>
-        <li>
-          Korkmaz, S., & Uysal, H. Ş. (2021). Contrast training in football and
-          its effect on the performance of students in this field of education.
-          <em>Propósitos y Representaciones, 9</em>(SPE3), 1282. (ESCI)
-        </li>
-      </ol>
+.tools{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:12px}
+.tools input{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--soft);height:46px;padding:0 14px;flex:1 1 260px}
+.tools div{display:flex;flex-wrap:wrap;gap:8px}
+.tools button{font:inherit;font-weight:600;color:inherit;background:none;border:1px solid var(--soft);min-height:46px;padding:0 14px;cursor:pointer}
+.tools button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+#found{color:var(--soft);margin-bottom:20px}
+.yr{display:grid;grid-template-columns:130px minmax(0,1fr);border-top:2px solid var(--ink);padding:18px 0 26px}
+.yr h3{font-size:32px;font-stretch:112%;line-height:1.1;color:var(--red)}
+.yr li{padding-bottom:18px}.yr li+li{border-top:1px solid var(--line);padding-top:18px}.yr li:last-child{padding-bottom:0}
+.yr h4{font-size:18px;line-height:1.35;font-weight:650;max-width:48em}
+.yr p{color:var(--soft);margin-top:5px;font-size:15px;max-width:62em}.yr p b{color:var(--ink)}.yr .ven{color:var(--ink)}
+.tag{display:inline-block;font-size:13px;font-weight:650;color:var(--red);border:1px solid;padding:0 7px;margin-left:4px}
+[hidden]{display:none!important}
 
-      <h3 data-key="national_articles">Makaleler (Ulusal)</h3>
-      <ol>
-        <li>
-          Şatır, D., Dinçer, F., & Uysal, H. Ş. (2024). Horizontal Sıçramanın
-          Değerlendirilmesinde Myjump 2 Uygulamasının Geçerliği ve Güvenirliği:
-          Test Tekrar Test Çalışması.
-          <em>Burdur Mehmet Akif Ersoy University Journal of Sports Sciences</em
-          >, 2(2), 1-9.
-        </li>
-        <li>
-          Uysal, H. Ş., Karafil, A. Y., Dalkıran O., Uysal, S. N., & Korkmaz, S.
-          (2023). Evaluation of research quality in systematic reviews specific
-          to exercise and sport sciences: Adapting TESTEX criteria to Turkish.
-          <em>Spor Bilimleri Araştırmaları Dergisi</em>, 8(3), 641-656. (TR
-          DİZİN)
-        </li>
-        <li>
-          Uysal, S. N. & Uysal, H. Ş. (2023). Türkiye’deki genç yüzücülerin
-          antropometrik özelliklerinin incelenmesi: Bir sistematik inceleme.
-          <em>Burdur Mehmet Akif Ersoy Üniversitesi Spor Bilimleri Dergisi</em>,
-          (1), 7-14. (Ulusal Makale)
-        </li>
-        <li>
-          Uysal, H. Ş., & Uysal, S. N. (2022). Evaluation of plyometric training
-          with bibliometric data: A descriptive study.
-          <em>Sporda Teori ve Uygulama Dergisi</em>, 1(1), 21-35. (Ulusal
-          Makale)
-        </li>
-        <li>
-          Karafil, A. Y., Uysal, H. Ş. & Akgül, M. H. (2022). Sporcuların
-          Antrenöre Yönelik Eleştirel Tutumları Ölçeğinin Türkçeye Uyarlanması:
-          Geçerlik ve Güvenirlik Çalışması.
-          <em>Ulusal Spor Bilimleri Dergisi</em>, 6(2), 95-104. (Ulusal Makale)
-        </li>
-        <li>
-          Uysal, H. Ş. & Atay, E. (2021). Beden Eğitimi ve Öğretim Temalı
-          Doktora Tezlerine İlişkin Bibliyometrik Analiz.
-          <em>Spor Bilimleri Araştırmaları Dergisi</em>, 6(1), 246-256. (TR
-          DİZİN)
-        </li>
-      </ol>
+.rows li{display:grid;gap:2px;padding:13px 0;border-top:1px solid var(--line)}.rows strong{font-weight:650}.rows span{color:var(--soft)}.rows strong span{color:inherit}
+.yr .rows li:first-child{border:0;padding-top:0}
 
-      <h3 data-key="books_and_chapters">Kitap ve Kitap Bölümleri</h3>
-      <ol>
-        <li>
-          Uysal, H. Ş., & Korkmaz, S. (2025). Hareket ve antrenman bilimlerinde
-          sistematik derleme metodolojisi: Bir uygulama rehberi. M. Ulaş (Ed.),
-          <em>Spor bilimlerinde çok boyutlu yaklaşımlar</em> içinde (ss. 41–60).
-          Yaz Yayınları.
-        </li>
-        <li>
-          Uysal, H.Ş., ve Dalkıran, O. (2021). Ortak Yönleriyle Spor Eğitimi.
-          E-kitap: Lambert Publishing. (Uluslararası Kitap Editörlüğü)
-        </li>
-        <li>
-          Baytur, S.N., Uysal, H.Ş., ve Korkmaz, S. (2021). Taktiksel Oyun
-          Modelinin Bibliyometrik Özellikler Açısından Değerlendirilmesi.
-          Dalkıran, O., & Uysal, H.Ş. (Ed.), Ortak yönleriyle spor eğitimi.
-          E-kitap: Lambert Publishing. (Uluslararası Kitap Bölümü)
-        </li>
-        <li>
-          Uysal, H.Ş., ve Turan, A. (2021). Türkiye'de ve Dünya'da Antrenör
-          Eğitimi. Dalkıran, O., & Uysal, H.Ş. (Ed.), Ortak yönleriyle spor
-          eğitimi. E-kitap: Lambert Publishing. (Uluslararası Kitap Bölümü)
-        </li>
-        <li>
-          Uysal, H.Ş., ve Korkmaz, S. (2021). Yüksek Şiddetli İnterval
-          Antrenmanlara Yönelik Literatür Rehberi: Bir Bibliyometrik Çalışma.
-          Kayantaş, İ., ve Ilkım, M. (Ed.), Sporda Araştırma ve Değerlendirmeler
-          - I. E-kitap: Gece Kitapevi. (Uluslararası Kitap Bölümü)
-        </li>
-        <li>
-          Uysal, H.Ş., ve Dalkıran, O. (2021). Antrenmanda Kullanılan Öğretim
-          Yöntemlerinin Değerlendirilmesi (Uygulama Örnekleriyle). Dalkıran, O.,
-          & Uysal, H.Ş. (Ed.), Ortak yönleriyle spor eğitimi. E-kitap: Lambert
-          Publishing. (Uluslararası Kitap Bölümü)
-        </li>
-        <li>
-          Uysal, H.Ş., ve Dalkıran, O. (2020). Hentbolda Pliometrik Antrenman ve
-          Uygulamaları. Dalkıran, O. (Ed.), Farklı yaklaşımlarla spor bölümü (s.
-          1-31). E-kitap: Lambert Publishing. (Uluslararası Kitap Bölümü)
-        </li>
-        <li>
-          Korkmaz, S., ve Uysal, H.Ş. (2020). Karbonhidrat ve Performans. Yavuz,
-          C., ve Tükel, Y. (Ed.), Sporda Akademik Yaklaşımlar-4 (s. 97-116).
-          E-kitap: Gece Kitapevi. (Uluslararası Kitap Bölümü)
-        </li>
-        <li>
-          Korkmaz, S., ve Uysal, H.Ş. (2020). Egzersiz Öncesi, Sırası ve Sonrası
-          CHO Tüketimi ve Atletik Performans. Yavuz, C., ve Tükel, Y. (Ed.),
-          Sporda Akademik Yaklaşımlar-5 (s. 145-175). E-kitap: Gece Kitapevi.
-          (Uluslararası Kitap Bölümü)
-        </li>
-      </ol>
+.contact{background:var(--track);color:#fff}
+.contact dl{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px;margin:0}
+dt{font-weight:650}dd{margin:4px 0 0;font-size:18px;overflow-wrap:anywhere}
+.social{display:flex;flex-wrap:wrap;gap:4px 28px;margin-top:36px;padding-top:16px;border-top:1px solid #fff}.social a{font-weight:650;line-height:44px}
+footer{background:var(--dark);color:#fff;padding:20px max(16px,5vw,calc((100vw - 1240px)/2));font-size:14px}
 
-      <h3 data-key="conference_papers">Bildiriler (Ulusal ve Uluslararası)</h3>
-      <ol>
-        <li>
-          Uysal, H. Ş. Korkmaz, S., Köse, Y., Alvurdu, S., & Thapa, R.K. (2024).
-          Fransız Kontrast Antrenmanın Sporcuların Sıçrama Performasına Etkisi:
-          Bir Sistematik Derleme ve Meta Analiz. 22. Uluslararası Spor Bilimleri
-          Kongresi, Ankara: Gazi Üniversitesi. (Uluslararası Bildiri)
-        </li>
-        <li>
-          Uysal, S.N., Yılmaz, E.B., Dalkıran, O., & Uysal, H.Ş. (2024). Beden
-          Eğitimi Öğretmen Adaylarına Yönelik Araştırma Eğilimleri:
-          Bibliyometrik Bir Değerlendirme. 12. Uluslararası Beden Eğitimi & Spor
-          Öğretmenliği Kongresi, Bursa: Bursa Uludağ Üniversitesi. (Uluslararası
-          Bildiri)
-        </li>
-        <li>
-          Uysal, H. Ş. & Korkmaz, S. (2023). Sportif Performansın Analizi ve
-          Yorumlanması İçin Yeni Bir Araç: R Programlama Dili ile SPOTY
-          Paketinin Geliştirilmesi. 15. Ulusal Spor Bilimleri Öğrenci Kongresi,
-          Ankara: Gazi Üniversitesi. (Ulusal Bildiri)
-        </li>
-        <li>
-          Uysal, H. Ş. & Korkmaz, S. (2023). Dikey Sıçrama Performansını Ölçmek
-          İçin Web Tabanlı Bir Uygulamanın Geliştirilmesi: JumpCalc
-          Uygulamasının Geçerliliği ve Güvenilirliği. 15. Ulusal Spor Bilimleri
-          Öğrenci Kongresi, Antalya: Amara Premier Hotel. (Uluslararası Bildiri)
-        </li>
-      </ol>
+@media(max-width:820px){.three{grid-template-columns:minmax(0,1fr)}.contact dl{grid-template-columns:minmax(0,1fr);gap:18px}}
+@media(max-width:640px){.hero,.two,.cv li{grid-template-columns:minmax(0,1fr)}.figs{grid-template-columns:repeat(2,minmax(0,1fr))}.yr{grid-template-columns:minmax(0,1fr);gap:14px}header{gap:12px}header nav{gap:18px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{header,.tools,#found,.act,.hero svg{display:none}.hero,.figs,.contact,footer{background:none;color:#000}.hero{display:block}.band{padding-block:14px}body{font-size:12px}.cv li,.yr li{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header>
+<nav aria-label="Menü"><a href="#research"><span class="tr" lang="tr">Araştırma</span><span class="en" lang="en">Research</span></a><a href="#career"><span class="tr" lang="tr">Özgeçmiş</span><span class="en" lang="en">Career</span></a><a href="#publications"><span class="tr" lang="tr">Yayınlar</span><span class="en" lang="en">Publications</span></a><a href="#service"><span class="tr" lang="tr">Editörlük</span><span class="en" lang="en">Editorial</span></a><a href="#training"><span class="tr" lang="tr">Eğitimler</span><span class="en" lang="en">Training</span></a><a href="#contact"><span class="tr" lang="tr">İletişim</span><span class="en" lang="en">Contact</span></a></nav>
+<div class="lang"><button id="lang-tr" type="button" aria-label="Türkçe" aria-pressed="true">TR</button><button id="lang-en" type="button" aria-label="English" aria-pressed="false">EN</button></div>
+</header>
+<main>
+<section class="hero band">
+<div>
+<h1>Hüseyin Şahin Uysal</h1>
+<p class="job"><span class="tr" lang="tr">Doktor Öğretim Üyesi, Antrenörlük Eğitimi Bölümü</span><span class="en" lang="en">Assistant Professor, Department of Coaching Education</span><br><span class="tr" lang="tr">Burdur Mehmet Akif Ersoy Üniversitesi</span><span class="en" lang="en">Burdur Mehmet Akif Ersoy University</span></p>
+<p><span class="tr" lang="tr">Kuvvet ve sürat antrenmanlarının sportif performansa etkisini, saha testlerinin geçerlik ve güvenirliğini çalışıyorum. Yayınlarımın önemli bir kısmı sistematik derleme ve meta-analiz.</span><span class="en" lang="en">I study how strength and speed training affect athletic performance, and how valid and reliable field tests are. Many of my publications are systematic reviews and meta-analyses.</span></p>
+<div class="act"><a href="#publications"><span class="tr" lang="tr">Yayınlara git</span><span class="en" lang="en">See publications</span></a><a href="https://scholar.google.com.tr/citations?user=yhHKbNYAAAAJ&amp;hl=tr">Google Scholar</a></div>
+</div>
+<svg viewBox="0 0 640 602" role="img" aria-label="Hüseyin Şahin Uysal">
+<defs><clipPath id="c"><circle cx="300" cy="300" r="122"/></clipPath></defs>
+<path d="M2400 160H300A140 140 0 0 0 300 440H2400Z" fill="#241c1a"/>
+<g class="lanes"><path d="M2400 160H300A140 140 0 0 0 300 440H2400"/><path d="M2400 128H300A172 172 0 0 0 300 472H2400"/><path d="M2400 96H300A204 204 0 0 0 300 504H2400"/><path d="M2400 64H300A236 236 0 0 0 300 536H2400"/><path d="M2400 32H300A268 268 0 0 0 300 568H2400"/><path d="M2400 0H300A300 300 0 0 0 300 600H2400"/><path d="M440 0V160"/></g><g class="nums"><text x="452" y="151">1</text><text x="452" y="119">2</text><text x="452" y="87">3</text><text x="452" y="55">4</text><text x="452" y="23">5</text></g>
+<image href="photo.png" x="177" y="177" width="246" height="246" clip-path="url(#c)" preserveAspectRatio="xMidYMid slice"/>
+<g class="cnt"><text x="450" y="312" font-size="92" font-weight="750">43</text><text class="tr" x="453" y="346" font-size="24">yayın ve bildiri</text><text class="en" x="453" y="346" font-size="24">publications</text></g>
+</svg>
+</section>
+<section class="figs band">
+<div><b>24</b><span class="tr" lang="tr">uluslararası makale</span><span class="en" lang="en">international articles</span></div><div><b>9</b><span class="tr" lang="tr">kitap ve kitap bölümü</span><span class="en" lang="en">books and chapters</span></div><div><b>6</b><span class="tr" lang="tr">dergide editöryal görev</span><span class="en" lang="en">journal editorial roles</span></div><div><b>10</b><span class="tr" lang="tr">dergide hakemlik</span><span class="en" lang="en">journals reviewed for</span></div>
+</section>
 
-      <h3 data-key="projects">Projeler</h3>
-      <ol>
-        <li>
-          Horizontal Sıçramanın Değerlendirilmesinde Myjump 2 Uygulamasının
-          Geçerliliği ve Güvenirliği: Test Tekrar Test Çalışması. (Devam Ediyor)
-          (TÜBİTAK 2209-A)
-        </li>
-      </ol>
-    </section>
+<section class="band" id="research">
+<h2><span class="tr" lang="tr">Araştırma alanları</span><span class="en" lang="en">Research areas</span></h2>
+<div class="three">
+<div><h3><span class="tr" lang="tr">Kuvvet, sürat ve sıçrama antrenmanı</span><span class="en" lang="en">Strength, speed and jump training</span></h3><p><span class="tr" lang="tr">Kompleks, kontrast ve pliometrik antrenman; sürat, çeviklik ve çabukluk çalışmaları; aktivasyon sonrası performans artışı. Çalışmaların bir bölümü futbolcular ve basketbolcularla.</span><span class="en" lang="en">Complex, contrast and plyometric training; speed, agility and quickness work; post-activation performance enhancement. Some of this work is with soccer and basketball players.</span></p></div>
+<div><h3><span class="tr" lang="tr">Performans ölçümü ve yazılım</span><span class="en" lang="en">Performance testing and software</span></h3><p><span class="tr" lang="tr">Yön değiştirme süratini ve sıçramayı ölçen mobil uygulamaların geçerlik ve güvenirliği. Bu alanda geliştirilen araçlar: R için SPOTY paketi ve web tabanlı JumpCalc.</span><span class="en" lang="en">Validity and reliability of mobile apps that measure change of direction speed and jumping. Tools developed in this area: the SPOTY package for R and the web-based JumpCalc.</span></p></div>
+<div><h3><span class="tr" lang="tr">Araştırma sentezi</span><span class="en" lang="en">Research synthesis</span></h3><p><span class="tr" lang="tr">Sistematik derleme, üç düzeyli meta-analiz ve bibliyometrik analiz. TESTEX kalite değerlendirme ölçütlerinin Türkçeye uyarlanması da bu çalışmalar arasında.</span><span class="en" lang="en">Systematic reviews, three-level meta-analysis and bibliometric analysis, including the Turkish adaptation of the TESTEX quality criteria.</span></p></div>
+</div>
+</section>
 
-    <section class="section">
-      <h2 data-key="peer_review_heading">Hakemlikler</h2>
+<section class="band zone career" id="career">
+<h2><span class="tr" lang="tr">Özgeçmiş</span><span class="en" lang="en">Career</span></h2>
+<h3><span class="tr" lang="tr">Deneyim</span><span class="en" lang="en">Experience</span></h3><ul class="cv"><li><div><strong><span class="tr" lang="tr">Doktor Öğretim Üyesi</span><span class="en" lang="en">Assistant Professor</span></strong><p><span class="tr" lang="tr">Burdur Mehmet Akif Ersoy Üniversitesi, Spor Bilimleri Fakültesi, Antrenörlük Eğitimi Bölümü</span><span class="en" lang="en">Burdur Mehmet Akif Ersoy University, Faculty of Sports Sciences, Department of Coaching Education</span></p></div><div class="lane"><i class="on" style="left:91.67%;width:8.33%"></i><small><span class="tr" lang="tr">2026–günümüz</span><span class="en" lang="en">2026–present</span></small></div></li><li><div><strong><span class="tr" lang="tr">Araştırmacı Üye</span><span class="en" lang="en">Affiliate Member</span></strong><p><span class="tr" lang="tr">Limerick Üniversitesi, Spor ve İnsan Performansı Araştırma Merkezi</span><span class="en" lang="en">University of Limerick, Sport and Human Performance Research Centre</span></p></div><div class="lane"><i class="on" style="left:83.33%;width:16.67%"></i><small><span class="tr" lang="tr">2025–günümüz</span><span class="en" lang="en">2025–present</span></small></div></li><li><div><strong><span class="tr" lang="tr">Araştırma Görevlisi</span><span class="en" lang="en">Research Assistant</span></strong><p><span class="tr" lang="tr">Burdur Mehmet Akif Ersoy Üniversitesi, Spor Bilimleri Fakültesi, Beden Eğitimi ve Spor Bölümü</span><span class="en" lang="en">Burdur Mehmet Akif Ersoy University, Faculty of Sports Sciences, Department of Physical Education and Sport</span></p></div><div class="lane"><i class="" style="left:41.67%;width:50.00%"></i><small>2020–2026</small></div></li></ul>
+<h3><span class="tr" lang="tr">Eğitim</span><span class="en" lang="en">Education</span></h3><ul class="cv"><li><div><strong><span class="tr" lang="tr">Doktora</span><span class="en" lang="en">Doctorate</span></strong><p><span class="tr" lang="tr">Burdur Mehmet Akif Ersoy Üniversitesi, Beden Eğitimi ve Spor Öğretimi</span><span class="en" lang="en">Burdur Mehmet Akif Ersoy University, Physical Education and Sport Teaching</span></p></div><div class="lane"><i class="" style="left:50.00%;width:33.33%"></i><small>2021–2025</small></div></li><li><div><strong><span class="tr" lang="tr">Ön Lisans</span><span class="en" lang="en">Associate Degree</span></strong><p><span class="tr" lang="tr">Afyon Kocatepe Üniversitesi, Bilgisayar Programcılığı</span><span class="en" lang="en">Afyon Kocatepe University, Computer Programming</span></p></div><div class="lane"><i class="" style="left:58.33%;width:16.67%"></i><small>2022–2024</small></div></li><li><div><strong><span class="tr" lang="tr">Yüksek Lisans</span><span class="en" lang="en">Master's Degree</span></strong><p><span class="tr" lang="tr">Burdur Mehmet Akif Ersoy Üniversitesi, Beden Eğitimi ve Spor Öğretimi</span><span class="en" lang="en">Burdur Mehmet Akif Ersoy University, Physical Education and Sport Teaching</span></p></div><div class="lane"><i class="" style="left:33.33%;width:16.67%"></i><small>2019–2021</small></div></li><li><div><strong><span class="tr" lang="tr">Lisans</span><span class="en" lang="en">Bachelor's Degree</span></strong><p><span class="tr" lang="tr">Sakarya Üniversitesi, Spor Bilimleri Fakültesi, Beden Eğitimi ve Spor Öğretmenliği</span><span class="en" lang="en">Sakarya University, Physical Education and Sports Teaching</span></p></div><div class="lane"><i class="" style="left:0.00%;width:33.33%"></i><small>2015–2019</small></div></li></ul>
+</section>
 
-      <ul>
-        <li>Kinesiology (SCI-E)</li>
-        <li>Journal of Men's Health (SCI-E)</li>
-        <li>Frontiers in Sports and Active Living (ESCI)</li>
-        <li>TRENDS in Sport Sciences (Scopus)</li>
-        <li>Spor Bilimleri ve Eğitim Dergisi (EBSCO SportDiscuss)</li>
-        <li>BMC Sports Science, Medicine and Rehabilitation (SCI-E)</li>
-        <li>Cogent Social Sciences (ESCI)</li>
-        <li>Sport Sciences for Health (ESCI)</li>
-        <li>Frontiers in Physiology (SCI-E)</li>
-        <li>Scientific Reports (SCI-E)</li>
-      </ul>
-    </section>
+<section class="band" id="publications">
+<h2><span class="tr" lang="tr">Yayınlar</span><span class="en" lang="en">Publications</span></h2>
+<div class="tools"><input id="q" type="search" aria-label="Yayınlarda ara" placeholder="Başlık, yazar veya dergi ara">
+<div id="types"><button type="button" data-f="" aria-pressed="true"><span class="tr" lang="tr">Tümü</span><span class="en" lang="en">All</span> 43</button><button type="button" data-f="int" aria-pressed="false"><span class="tr" lang="tr">Uluslararası makale</span><span class="en" lang="en">International articles</span> 24</button><button type="button" data-f="nat" aria-pressed="false"><span class="tr" lang="tr">Ulusal makale</span><span class="en" lang="en">National articles</span> 6</button><button type="button" data-f="book" aria-pressed="false"><span class="tr" lang="tr">Kitap</span><span class="en" lang="en">Books</span> 9</button><button type="button" data-f="conf" aria-pressed="false"><span class="tr" lang="tr">Bildiri</span><span class="en" lang="en">Conference papers</span> 4</button></div></div>
+<p id="found" role="status"></p>
+<div id="list"><section class="yr"><h3>2026</h3><ul><li data-t="int"><h4>Effects of Complex Training Versus Ballistic Training on Physical Fitness Abilities of Athletes and Healthy Individuals: A Systematic Review with Meta-analysis</h4><p>Thapa, R. K., Bagchi, A., <b>Uysal, H. Ş.</b>, Talukdar, K., Afonso, J., &amp; Ramirez-Campillo, R.</p><p class="ven"><em>Sports Medicine</em>, 1-22. <span class="tag">SCI-E</span></p></li><li data-t="int"><h4>The effect of FallProof exercise programs on balance, fear of falling and quality of life in older adults: a systematic review with meta-analysis</h4><p>Alghosi, M., Khazanin, H., Faraji, S., <b>Uysal, H. Ş.</b>, Daneshmandi, H., Majelan, A. S., ... &amp; Rossettini, G.</p><p class="ven"><em>BMC Geriatrics</em>. <span class="tag">SCI-E</span></p></li><li data-t="int"><h4>Perceptual–motor performance and neural conduction asymmetries in elite basketball players</h4><p>Devrilmez, M., Soslu, R., Devrilmez, E., Uysal, A., Özer, Ö., Akgül, M. Ş., ... &amp; <b>Uysal, H. Ş.</b></p><p class="ven"><em>BMC Sports Science, Medicine and Rehabilitation</em>. <span class="tag">SCI-E</span></p></li><li data-t="int"><h4>Global map of tennis elbow literature: A bibliometric analysis supported with statistical methods</h4><p>Korkmaz, S., <b>Uysal, H. Ş.</b>, Antohe, B., &amp; Panaet, E. A.</p><p class="ven"><em>Journal of Human Sport and Exercise</em>, 21(1), 227-245. <span class="tag">ESCI</span></p></li><li data-t="int"><h4>Modeling environmental, social, and psychological barriers to physical activity in older adults with low physical activity: A principal component analysis</h4><p>Bacak, Ç., Uysal, S. N., Say Şahin, D., Dalkıran, O., Korkmaz, S., Yılmaz, E. B., &amp; <b>Uysal, H. Ş.</b></p><p class="ven"><em>Educational Gerontology</em>, 1-17. <span class="tag">SSCI</span></p></li></ul></section><section class="yr"><h3>2025</h3><ul><li data-t="int"><h4>Effects of the FIFA 11+ Program on Physical Fitness in Youth and Adult Soccer Players: A Systematic Review and Meta-analysis</h4><p>Kambitta Valappil, I. N., Govindasamy, K., Vasanthi, G., Elayaraja, M., Clark, C. C., Parpa, K., ... &amp; Granacher, U.</p><p class="ven"><em>Sports Medicine</em>, 1-21. <span class="tag">SCI-E</span></p></li><li data-t="int"><h4>Thermal imaging responses of lower-limb muscles following anaerobic testing in male soccer players: A time-series approach</h4><p>Korkmaz, S., Thapa, R. K., Relph, N., Çalık, İ., &amp; <b>Uysal, H. Ş.</b></p><p class="ven"><em>PLOS One</em>, 20(10), e0331102. <span class="tag">SCI-E Q2</span></p></li><li data-t="int"><h4>Effects of Complex Training on Physical Fitness Measures of Female Participants: A Systematic Review With Meta-Analysis</h4><p>Thapa, R. K., Raizada, S., <b>Uysal, H. Ş.</b>, Lim, J., Clemente, F. M., &amp; Ramirez-Campillo, R.</p><p class="ven"><em>Women in Sport and Physical Activity Journal</em>, 33(1). <span class="tag">ESCI, Scopus</span></p></li><li data-t="int"><h4>Modeling the Factors Affecting the Career Planning Process of Sports Science Faculty Student-Athletes in Türkiye: Principal Component Analysis Approach</h4><p>Uysal, S. N., Dalkıran, O., <b>Uysal, H. Ş.</b>, Clark, C., &amp; Zammitti, A.</p><p class="ven"><em>Pamukkale Journal of Sport Sciences</em>, 16(3), 731-755. <span class="tag">Scopus</span></p></li><li data-t="int"><h4>Effects of Blood Flow Restriction Resistance Exercise Versus Traditional Resistance Exercise in Voluntary Exhaustion on Quadriceps Muscle Adaptations in Untrained Young Males: A Randomized Trial</h4><p>Akgül, M. Ş., <b>Uysal, H. Ş.</b>, Keskin, N. K., Çetin, T., Başdemirci, M., Akgül, M. N., ... &amp; Soslu, R.</p><p class="ven"><em>Medicina</em>, 61(5), 804. <span class="tag">SCI-E Q1</span></p></li><li data-t="int"><h4>Effect of Speed, Agility, and Quickness Training on Linear Sprint, Jump, and Change of Direction Speed Performance in Soccer Players: A Systematic Review and Three-Level Meta-Analysis</h4><p><b>Uysal, H. Ş.</b>, Korkmaz, S., Sen, S., Thapa, R. K., &amp; Pojskic, H.</p><p class="ven"><em>Strength &amp; Conditioning Journal</em>, 47(2), 184-204. <span class="tag">SCI-E Q2</span></p></li><li data-t="int"><h4>Modelling of ankle joint range of motion and landing quality scores in female soccer players with quantile regression approach</h4><p>Rad, N. F., Alimoradi, M., Antohe, B., <b>Uysal, H. Ş.</b>, Korkmaz, S., Relph, N., &amp; Mohammadian, Z.</p><p class="ven"><em>PLOS One</em>, 20(6), e0325180. <span class="tag">SCI-E Q2</span></p></li><li data-t="book"><h4>Hareket ve antrenman bilimlerinde sistematik derleme metodolojisi: Bir uygulama rehberi</h4><p><b>Uysal, H. Ş.</b>, &amp; Korkmaz, S.</p><p class="ven">M. Ulaş (Ed.), <em>Spor bilimlerinde çok boyutlu yaklaşımlar</em> içinde (ss. 41–60). Yaz Yayınları.</p></li></ul></section><section class="yr"><h3>2024</h3><ul><li data-t="int"><h4>Relationship between Spinal Range of Motion and Functional Tests in University Students: The Role of Demographic Factors</h4><p>Balint, N. T., Antohe, B. A., <b>Uysal, H. S.</b>, Cristuță, A. M., &amp; Rață, M.</p><p class="ven"><em>Healthcare</em>, 12(10), 1029. <span class="tag">SSCI Q2</span></p></li><li data-t="int"><h4>The effect of six-week bodyweight high-intensity interval training on the performance of young female athletes</h4><p><b>Uysal, H. Ş.</b>, Korkmaz, S., &amp; Aksakallı, O.</p><p class="ven"><em>Mehmet Akif Ersoy University Journal of Health Sciences Institute</em>, 12(1), 15-25. <span class="tag">DOAJ</span></p></li><li data-t="int"><h4>Effects of Myofascial Release Techniques on Joint Range of Motion of Athletes: A Systematic Review and Meta-Analysis of Randomized Controlled Trials</h4><p>Antohe, B. A., Alshana, O., <b>Uysal, H. Ş.</b>, Rață, M., Iacob, G. S., &amp; Panaet, E. A.</p><p class="ven"><em>Sports</em>, 12(5), 132. <span class="tag">Scopus Q1</span></p></li><li data-t="int"><h4>Investigation of factors contributing to university students' addiction to esports games</h4><p>Karafil, A. Y., &amp; <b>Uysal, H. Ş.</b></p><p class="ven"><em>Acta Gymnica</em>, 54, e20204.002 <span class="tag">ESCI</span></p></li><li data-t="int"><h4>Effects of complex training compared to resistance training alone on physical fitness of healthy individuals: A systematic review with meta-analysis</h4><p>Thapa, R. K., <b>Uysal, H. Ş.</b>, Clemente, F. M., Afonso, J., &amp; Ramirez-Campillo, R.</p><p class="ven"><em>Journal of Sports Sciences</em>, 42(14), 1367-1389. <span class="tag">SCI-E Q2</span></p></li><li data-t="int"><h4>Changes in Defensive Variables Determining Success in the NBA over the Last 10 Years</h4><p>Buyukcelebi, H., Sahin, F. N., Acak, M., <b>Uysal, H. Ş.</b>, Sari, C., Erkan, D., ... &amp; Karayigit, R.</p><p class="ven"><em>Applied Sciences</em>, 14(15), 6696. <span class="tag">SCI-E Q1</span></p></li><li data-t="int"><h4>Effects of Different Intensities of Post-Activation Performance Enhancement Protocols on Repeated Sprint Ability in Male Soccer Players: A Randomized Crossover Trial</h4><p>Akgül, M. Ş., Tohănean, D. I., Akçay, N., Păun, L. I., Çetin, T., <b>Uysal, H. Ş.</b>, &amp; Alexe, C. I.</p><p class="ven"><em>Applied Sciences</em>, 14(23), 11269. <span class="tag">SCI-E Q1</span></p></li><li data-t="nat"><h4>Horizontal Sıçramanın Değerlendirilmesinde Myjump 2 Uygulamasının Geçerliği ve Güvenirliği: Test Tekrar Test Çalışması</h4><p>Şatır, D., Dinçer, F., &amp; <b>Uysal, H. Ş.</b></p><p class="ven"><em>Burdur Mehmet Akif Ersoy University Journal of Sports Sciences</em>, 2(2), 1-9.</p></li><li data-t="conf"><h4>Fransız Kontrast Antrenmanın Sporcuların Sıçrama Performansına Etkisi: Bir Sistematik Derleme ve Meta Analiz</h4><p><b>Uysal, H. Ş.</b> Korkmaz, S., Köse, Y., Alvurdu, S., &amp; Thapa, R.K.</p><p class="ven">22. Uluslararası Spor Bilimleri Kongresi, Ankara: Gazi Üniversitesi. <span class="tag"><span class="tr" lang="tr">Uluslararası Bildiri</span><span class="en" lang="en">International congress</span></span></p></li><li data-t="conf"><h4>Beden Eğitimi Öğretmen Adaylarına Yönelik Araştırma Eğilimleri: Bibliyometrik Bir Değerlendirme</h4><p>Uysal, S.N., Yılmaz, E.B., Dalkıran, O., &amp; <b>Uysal, H.Ş.</b></p><p class="ven">12. Uluslararası Beden Eğitimi &amp; Spor Öğretmenliği Kongresi, Bursa: Bursa Uludağ Üniversitesi. <span class="tag"><span class="tr" lang="tr">Uluslararası Bildiri</span><span class="en" lang="en">International congress</span></span></p></li></ul></section><section class="yr"><h3>2023</h3><ul><li data-t="int"><h4>Validity, reliability, and sensitivity of mobile applications to assess change of direction speed</h4><p><b>Uysal, H. Ş.</b>, Ojeda-Aravena, A., Ulaş, M., Báez-San Martín, E., &amp; Ramírez-Campillo, R.</p><p class="ven"><em>Journal of Human Kinetics, 87</em>, 217. <span class="tag">SCI Q2</span></p></li><li data-t="int"><h4>The relationship between magnetic resonance imaging and functional tests assessment in patients with lumbar disk hernia</h4><p>Antohe, B. A., <b>Uysal, H. Ş.</b>, Panaet, A. E., Iacob, G. S., &amp; Rață, M.</p><p class="ven"><em>Healthcare, 11</em> (19), 2669. <span class="tag">SCI Q2</span></p></li><li data-t="int"><h4>Effect of joint distraction exercises with elastic band during warm-up on maximum strength performance in male bodybuilders: A cross-sectional study</h4><p>Çağlın, E. T., Damat, M., <b>Uysal, H. Ş.</b>, Korkmaz, S., &amp; Antohe, B. A.</p><p class="ven"><em>European Journal Of Human Movement</em>, 50, 19-30. <span class="tag">ESCI</span></p></li><li data-t="int"><h4>The Effect of Combined Strength Training on Vertical Jump Performance in Young Basketball Players: A Systematic Review and Meta-analysis</h4><p><b>Uysal, H. Ş.</b>, Dalkıran, O., Korkmaz, S., Akyıldız, Z., Nobari, H., &amp; Clemente, F. M.</p><p class="ven"><em>Strength &amp; Conditioning Journal</em>, 10-1519. <span class="tag">SCI Q3</span></p></li><li data-t="nat"><h4>Evaluation of research quality in systematic reviews specific to exercise and sport sciences: Adapting TESTEX criteria to Turkish</h4><p><b>Uysal, H. Ş.</b>, Karafil, A. Y., Dalkıran O., Uysal, S. N., &amp; Korkmaz, S.</p><p class="ven"><em>Spor Bilimleri Araştırmaları Dergisi</em>, 8(3), 641-656. <span class="tag">TR Dizin</span></p></li><li data-t="nat"><h4>Türkiye’deki genç yüzücülerin antropometrik özelliklerinin incelenmesi: Bir sistematik inceleme</h4><p>Uysal, S. N. &amp; <b>Uysal, H. Ş.</b></p><p class="ven"><em>Burdur Mehmet Akif Ersoy Üniversitesi Spor Bilimleri Dergisi</em>, (1), 7-14. <span class="tag"><span class="tr" lang="tr">Ulusal Makale</span><span class="en" lang="en">National journal</span></span></p></li><li data-t="conf"><h4>Sportif Performansın Analizi ve Yorumlanması İçin Yeni Bir Araç: R Programlama Dili ile SPOTY Paketinin Geliştirilmesi</h4><p><b>Uysal, H. Ş.</b> &amp; Korkmaz, S.</p><p class="ven">15. Ulusal Spor Bilimleri Öğrenci Kongresi, Ankara: Gazi Üniversitesi. <span class="tag"><span class="tr" lang="tr">Ulusal Bildiri</span><span class="en" lang="en">National congress</span></span></p></li><li data-t="conf"><h4>Dikey Sıçrama Performansını Ölçmek İçin Web Tabanlı Bir Uygulamanın Geliştirilmesi: JumpCalc Uygulamasının Geçerliliği ve Güvenilirliği</h4><p><b>Uysal, H. Ş.</b> &amp; Korkmaz, S.</p><p class="ven">15. Ulusal Spor Bilimleri Öğrenci Kongresi, Antalya: Amara Premier Hotel. <span class="tag"><span class="tr" lang="tr">Uluslararası Bildiri</span><span class="en" lang="en">International congress</span></span></p></li></ul></section><section class="yr"><h3>2022</h3><ul><li data-t="nat"><h4>Evaluation of plyometric training with bibliometric data: A descriptive study</h4><p><b>Uysal, H. Ş.</b>, &amp; Uysal, S. N.</p><p class="ven"><em>Sporda Teori ve Uygulama Dergisi</em>, 1(1), 21-35. <span class="tag"><span class="tr" lang="tr">Ulusal Makale</span><span class="en" lang="en">National journal</span></span></p></li><li data-t="nat"><h4>Sporcuların Antrenöre Yönelik Eleştirel Tutumları Ölçeğinin Türkçeye Uyarlanması: Geçerlik ve Güvenirlik Çalışması</h4><p>Karafil, A. Y., <b>Uysal, H. Ş.</b> &amp; Akgül, M. H.</p><p class="ven"><em>Ulusal Spor Bilimleri Dergisi</em>, 6(2), 95-104. <span class="tag"><span class="tr" lang="tr">Ulusal Makale</span><span class="en" lang="en">National journal</span></span></p></li></ul></section><section class="yr"><h3>2021</h3><ul><li data-t="int"><h4>Contrast training in football and its effect on the performance of students in this field of education</h4><p>Korkmaz, S., &amp; <b>Uysal, H. Ş.</b></p><p class="ven"><em>Propósitos y Representaciones, 9</em> (SPE3), 1282. <span class="tag">ESCI</span></p></li><li data-t="nat"><h4>Beden Eğitimi ve Öğretim Temalı Doktora Tezlerine İlişkin Bibliyometrik Analiz</h4><p><b>Uysal, H. Ş.</b> &amp; Atay, E.</p><p class="ven"><em>Spor Bilimleri Araştırmaları Dergisi</em>, 6(1), 246-256. <span class="tag">TR Dizin</span></p></li><li data-t="book"><h4>Ortak Yönleriyle Spor Eğitimi</h4><p><b>Uysal, H.Ş.</b>, ve Dalkıran, O.</p><p class="ven">E-kitap: Lambert Publishing. <span class="tag"><span class="tr" lang="tr">Uluslararası Kitap Editörlüğü</span><span class="en" lang="en">Edited book, international</span></span></p></li><li data-t="book"><h4>Taktiksel Oyun Modelinin Bibliyometrik Özellikler Açısından Değerlendirilmesi</h4><p>Baytur, S.N., <b>Uysal, H.Ş.</b>, ve Korkmaz, S.</p><p class="ven">Dalkıran, O., &amp; Uysal, H.Ş. (Ed.), Ortak yönleriyle spor eğitimi. E-kitap: Lambert Publishing. <span class="tag"><span class="tr" lang="tr">Uluslararası Kitap Bölümü</span><span class="en" lang="en">Book chapter, international</span></span></p></li><li data-t="book"><h4>Türkiye'de ve Dünya'da Antrenör Eğitimi</h4><p><b>Uysal, H.Ş.</b>, ve Turan, A.</p><p class="ven">Dalkıran, O., &amp; Uysal, H.Ş. (Ed.), Ortak yönleriyle spor eğitimi. E-kitap: Lambert Publishing. <span class="tag"><span class="tr" lang="tr">Uluslararası Kitap Bölümü</span><span class="en" lang="en">Book chapter, international</span></span></p></li><li data-t="book"><h4>Yüksek Şiddetli İnterval Antrenmanlara Yönelik Literatür Rehberi: Bir Bibliyometrik Çalışma</h4><p><b>Uysal, H.Ş.</b>, ve Korkmaz, S.</p><p class="ven">Kayantaş, İ., ve Ilkım, M. (Ed.), Sporda Araştırma ve Değerlendirmeler - I. E-kitap: Gece Kitapevi. <span class="tag"><span class="tr" lang="tr">Uluslararası Kitap Bölümü</span><span class="en" lang="en">Book chapter, international</span></span></p></li><li data-t="book"><h4>Antrenmanda Kullanılan Öğretim Yöntemlerinin Değerlendirilmesi (Uygulama Örnekleriyle)</h4><p><b>Uysal, H.Ş.</b>, ve Dalkıran, O.</p><p class="ven">Dalkıran, O., &amp; Uysal, H.Ş. (Ed.), Ortak yönleriyle spor eğitimi. E-kitap: Lambert Publishing. <span class="tag"><span class="tr" lang="tr">Uluslararası Kitap Bölümü</span><span class="en" lang="en">Book chapter, international</span></span></p></li></ul></section><section class="yr"><h3>2020</h3><ul><li data-t="book"><h4>Hentbolda Pliometrik Antrenman ve Uygulamaları</h4><p><b>Uysal, H.Ş.</b>, ve Dalkıran, O.</p><p class="ven">Dalkıran, O. (Ed.), Farklı yaklaşımlarla spor bölümü (s. 1-31). E-kitap: Lambert Publishing. <span class="tag"><span class="tr" lang="tr">Uluslararası Kitap Bölümü</span><span class="en" lang="en">Book chapter, international</span></span></p></li><li data-t="book"><h4>Karbonhidrat ve Performans</h4><p>Korkmaz, S., ve <b>Uysal, H.Ş.</b></p><p class="ven">Yavuz, C., ve Tükel, Y. (Ed.), Sporda Akademik Yaklaşımlar-4 (s. 97-116). E-kitap: Gece Kitapevi. <span class="tag"><span class="tr" lang="tr">Uluslararası Kitap Bölümü</span><span class="en" lang="en">Book chapter, international</span></span></p></li><li data-t="book"><h4>Egzersiz Öncesi, Sırası ve Sonrası CHO Tüketimi ve Atletik Performans</h4><p>Korkmaz, S., ve <b>Uysal, H.Ş.</b></p><p class="ven">Yavuz, C., ve Tükel, Y. (Ed.), Sporda Akademik Yaklaşımlar-5 (s. 145-175). E-kitap: Gece Kitapevi. <span class="tag"><span class="tr" lang="tr">Uluslararası Kitap Bölümü</span><span class="en" lang="en">Book chapter, international</span></span></p></li></ul></section></div>
+<section class="yr"><h3 style="font-size:21px"><span class="tr" lang="tr">Proje</span><span class="en" lang="en">Project</span></h3><div><h4>Horizontal Sıçramanın Değerlendirilmesinde Myjump 2 Uygulamasının Geçerliliği ve Güvenirliği: Test Tekrar Test Çalışması</h4><p class="ven">TÜBİTAK 2209-A, <span class="tr" lang="tr">devam ediyor</span><span class="en" lang="en">ongoing</span></p></div></section>
+</section>
 
-    <section class="section">
-      <h2 data-key="education_roles_heading">Görevler-Verdiği Eğitimler</h2>
+<section class="band zone two" id="service">
+<div><h2><span class="tr" lang="tr">Editöryal görevler</span><span class="en" lang="en">Editorial roles</span></h2><ul class="rows"><li><strong><span class="tr" lang="tr">BMC Sports Science, Medicine and Rehabilitation (SCI-E Q1)</span><span class="en" lang="en">BMC Sports Science, Medicine and Rehabilitation (SCI-E Q1)</span></strong><span><span class="tr" lang="tr">Yayın Kurulu Üyesi</span><span class="en" lang="en">Editorial Board Member</span></span></li><li><strong><span class="tr" lang="tr">PLOS One (SCI-E Q2)</span><span class="en" lang="en">PLOS One (SCI-E Q2)</span></strong><span><span class="tr" lang="tr">Yayın Kurulu Üyesi</span><span class="en" lang="en">Editorial Board Member</span></span></li><li><strong><span class="tr" lang="tr">Advances in Rehabilitation Science and Practice (ESCI)</span><span class="en" lang="en">Advances in Rehabilitation Science and Practice (ESCI)</span></strong><span><span class="tr" lang="tr">Yayın Kurulu Üyesi</span><span class="en" lang="en">Editorial Board Member</span></span></li><li><strong><span class="tr" lang="tr">Burdur Mehmet Akif Ersoy Üniversitesi Spor Bilimleri Dergisi</span><span class="en" lang="en">Burdur Mehmet Akif Ersoy University Journal of Sports Sciences</span></strong><span><span class="tr" lang="tr">Yardımcı Editör</span><span class="en" lang="en">Associate Editor</span></span></li><li><strong><span class="tr" lang="tr">Journal of Coaching and Sports Science (Scopus)</span><span class="en" lang="en">Journal of Coaching and Sports Science (Scopus)</span></strong><span><span class="tr" lang="tr">Yayın Kurulu Üyesi</span><span class="en" lang="en">Editorial Board Member</span></span></li><li><strong><span class="tr" lang="tr">Journal for the Study of Sports and Athletes in Education (ESCI)</span><span class="en" lang="en">Journal for the Study of Sports and Athletes in Education (ESCI)</span></strong><span><span class="tr" lang="tr">Yayın Kurulu Üyesi</span><span class="en" lang="en">Editorial Board Member</span></span></li></ul></div>
+<div><h2><span class="tr" lang="tr">Hakemlikler</span><span class="en" lang="en">Peer review</span></h2><ul class="rows"><li><strong>Kinesiology</strong><span>SCI-E</span></li><li><strong>Journal of Men's Health</strong><span>SCI-E</span></li><li><strong>Frontiers in Sports and Active Living</strong><span>ESCI</span></li><li><strong>TRENDS in Sport Sciences</strong><span>Scopus</span></li><li><strong>Spor Bilimleri ve Eğitim Dergisi</strong><span>EBSCO SportDiscuss</span></li><li><strong>BMC Sports Science, Medicine and Rehabilitation</strong><span>SCI-E</span></li><li><strong>Cogent Social Sciences</strong><span>ESCI</span></li><li><strong>Sport Sciences for Health</strong><span>ESCI</span></li><li><strong>Frontiers in Physiology</strong><span>SCI-E</span></li><li><strong>Scientific Reports</strong><span>SCI-E</span></li></ul></div>
+</section>
 
-      <h3 data-key="faculty_roles_heading">Fakülte Görevleri</h3>
-      <ul data-key="faculty_roles_list">
-        <li>
-          Burdur Mehmet Akif Ersoy Üniversitesi Araştırma Geliştirme
-          Koordinatörlüğü (Koordinatörlük Üyesi)
-        </li>
-        <li>
-          Burdur Mehmet Akif Ersoy Üniversitesi Tanıtım Koordinatörlüğü
-          (Koordinatörlük Üyesi)
-        </li>
-        <li>MAKÜ Kariyer Geliştirme UAM Merkezi (Merkez Temsilcisi)</li>
-        <li>
-          Beden Eğitimi ve Spor Öğretmenliği Bölümü Birim Akademik Teşvik
-          Başvuru ve İnceleme Komisyonu (Komisyon Üyesi)
-        </li>
-        <li>
-          Spor Bilimleri Fakültesi Birim Kalite Komisyonu (Komisyon Üyesi)
-        </li>
-        <li>
-          Spor Bilimleri Fakültesi Performans Ölçme ve Değerlendirme Çalışma
-          Grubu (Grup Üyesi)
-        </li>
-        <li>
-          Spor Bilimleri Fakültesi Fizyoterapi ve Ergojenik Yardımcılar Çalışma
-          Grubu (Grup Üyesi)
-        </li>
-        <li>Spor Bilimleri Fakültesi Web Sitesi (Web Sayfası Yöneticisi)</li>
-        <li>
-          Burdur Mehmet Akif Ersoy Üniversitesi Spor Bilimleri Dergisi
-          (Sekreterya)
-        </li>
-        <li>
-          Burdur Mehmet Akif Ersoy Üniversitesi Girişimsel Olmayan Klinik
-          Araştırmalar Etik Kurulu (Web Sayfası Yöneticisi)
-        </li>
-      </ul>
+<section class="band" id="training"><h2><span class="tr" lang="tr">Verdiği eğitimler</span><span class="en" lang="en">Training delivered</span></h2><section class="yr"><h3>2023</h3><ul class="rows"><li><strong><span class="tr" lang="tr">Hıza Dayalı Kuvvet Antrenmanı</span><span class="en" lang="en">Velocity-Based Strength Training</span></strong><span><span class="tr" lang="tr">Türkiye Futbol Federasyonu Isparta-Burdur Sürekli Antrenör Gelişim Semineri, Isparta, 13 Mayıs 2023</span><span class="en" lang="en">Turkish Football Federation, Isparta-Burdur Continuous Coach Development Seminar, Isparta, May 13, 2023</span></span></li><li><strong><span class="tr" lang="tr">Performans Ölçümünde Mobil Uygulama Kullanımı</span><span class="en" lang="en">Use of Mobile Applications in Performance Measurement</span></strong><span><span class="tr" lang="tr">Türkiye Futbol Federasyonu Isparta-Burdur Sürekli Antrenör Gelişim Semineri, Isparta, 13 Mayıs 2023</span><span class="en" lang="en">Turkish Football Federation, Isparta-Burdur Continuous Coach Development Seminar, Isparta, May 13, 2023</span></span></li><li><strong><span class="tr" lang="tr">Futbolda Performans Testlerinin Uygulanması ve Değerlendirilmesi İçin SPOTY Paketinin Kullanımı</span><span class="en" lang="en">Use of SPOTY Package for Application and Evaluation of Performance Tests in Football</span></strong><span><span class="tr" lang="tr">Türkiye Futbol Federasyonu Isparta-Burdur Sürekli Antrenör Gelişim Semineri, Isparta, 9 Haziran 2023</span><span class="en" lang="en">Turkish Football Federation, Isparta-Burdur Continuous Coach Development Seminar, Isparta, June 9, 2023</span></span></li></ul></section><section class="yr"><h3>2022</h3><ul class="rows"><li><strong><span class="tr" lang="tr">Sporcu Beslenmesi ve Sporcu Performans Ölçümü</span><span class="en" lang="en">Athlete Nutrition and Performance Measurement</span></strong><span><span class="tr" lang="tr">Türkiye Hentbol Federasyonu U16 Kız Milli Hentbol Takımı Test Ölçü, Burdur, 9 Haziran 2022</span><span class="en" lang="en">Turkish Handball Federation U16 Girls National Handball Team Test, Burdur, June 9, 2022</span></span></li><li><strong><span class="tr" lang="tr">Hentbol Hakem ve Gözlemci Semineri Mekik Testi</span><span class="en" lang="en">Handball Referee and Observer Seminar: Shuttle Run Test</span></strong><span><span class="tr" lang="tr">Türkiye Hentbol Federasyonu, Burdur, 9 Haziran 2022</span><span class="en" lang="en">Turkish Handball Federation, Burdur, June 9, 2022</span></span></li><li><strong><span class="tr" lang="tr">Futbolda RAMP Protokolü ve Uygulamaları</span><span class="en" lang="en">RAMP Protocol in Football and Its Applications</span></strong><span><span class="tr" lang="tr">Türkiye Futbol Federasyonu Isparta-Burdur Sürekli Antrenör Gelişim Semineri, Isparta, 24 Aralık 2022</span><span class="en" lang="en">Turkish Football Federation, Isparta-Burdur Continuous Coach Development Seminar, Isparta, December 24, 2022</span></span></li><li><strong><span class="tr" lang="tr">Futbolda Maksimal Aerobik Hız Antrenmanı</span><span class="en" lang="en">Maximum Aerobic Speed Training in Football</span></strong><span><span class="tr" lang="tr">Türkiye Futbol Federasyonu Isparta-Burdur Sürekli Antrenör Gelişim Semineri, Isparta, 24 Aralık 2022</span><span class="en" lang="en">Turkish Football Federation, Isparta-Burdur Continuous Coach Development Seminar, Isparta, December 24, 2022</span></span></li></ul></section><section class="yr"><h3>2021</h3><ul class="rows"><li><strong><span class="tr" lang="tr">Antrenman Metotlarında Güncel Yaklaşımlar</span><span class="en" lang="en">Current Approaches in Training Methods</span></strong><span><span class="tr" lang="tr">Türkiye Futbol Federasyonu Isparta-Burdur Sürekli Antrenör Gelişim Semineri, Isparta, 5 Ağustos 2021</span><span class="en" lang="en">Turkish Football Federation, Isparta-Burdur Continuous Coach Development Seminar, Isparta, August 5, 2021</span></span></li><li><strong><span class="tr" lang="tr">Okullarda Hareketlilik</span><span class="en" lang="en">Mobility in Schools</span></strong><span><span class="tr" lang="tr">Gençlik Destek Projeleri Programı, Ercan Akın Lisesi, Burdur, 17 Aralık 2021</span><span class="en" lang="en">Youth Support Projects Program, Ercan Akın High School, Burdur, December 17, 2021</span></span></li><li><strong><span class="tr" lang="tr">Sporcu Beslenmesi</span><span class="en" lang="en">Athlete Nutrition</span></strong><span><span class="tr" lang="tr">Spor Masörü Yetiştirme Kursu, Burdur, 26 Ekim-07 Kasım 2021</span><span class="en" lang="en">Sports Masseur Training Course, Burdur, October 26–November 07, 2021</span></span></li></ul></section></section>
 
-      <h3 data-key="trainings_heading">Verdiği Eğitimler</h3>
-      <ul data-key="trainings_list">
-        <li>
-          Antrenman Metotlarında Güncel Yaklaşımlar (Türkiye Futbol Federasyonu
-          Isparta-Burdur Sürekli Antrenör Gelişim Semineri, Isparta, 5 Ağustos
-          2021)
-        </li>
-        <li>
-          Okullarda Hareketlilik (Gençlik Destek Projeleri Programı, Ercan Akın
-          Lisesi, Burdur, 17 Aralık 2021)
-        </li>
-        <li>
-          Sporcu Beslenmesi ve Sporcu Performans Ölçümü (Türkiye Hentbol
-          Federasyonu U16 Kız Milli Hentbol Takımı Test Ölçü, Burdur, 9 Haziran
-          2022)
-        </li>
-        <li>
-          Hentbol Hakem ve Gözlemci Semineri Mekik Testi (Türkiye Hentbol
-          Federasyonu, Burdur, 9 Haziran 2022)
-        </li>
-        <li>
-          Futbolda RAMP Protokolü ve Uygulamaları (Türkiye Futbol Federasyonu
-          Isparta-Burdur Sürekli Antrenör Gelişim Semineri, Isparta, 24 Aralık
-          2022)
-        </li>
-        <li>
-          Futbolda Maksimal Aerobik Hız Antrenmanı (Türkiye Futbol Federasyonu
-          Isparta-Burdur Sürekli Antrenör Gelişim Semineri, Isparta, 24 Aralık
-          2022)
-        </li>
-        <li>
-          Hıza Dayalı Kuvvet Antrenmanı (Türkiye Futbol Federasyonu
-          Isparta-Burdur Sürekli Antrenör Gelişim Semineri, Isparta, 13 Mayıs
-          2023)
-        </li>
-        <li>
-          Performans Ölçümünde Mobil Uygulama Kullanımı (Türkiye Futbol
-          Federasyonu Isparta-Burdur Sürekli Antrenör Gelişim Semineri, Isparta,
-          13 Mayıs 2023)
-        </li>
-        <li>
-          Futbolda Performans Testlerinin Uygulanması ve Değerlendirilmesi İçin
-          SPOTY Paketinin Kullanımı (Türkiye Futbol Federasyonu Isparta-Burdur
-          Sürekli Antrenör Gelişim Semineri, Isparta, 9 Haziran 2023)
-        </li>
-        <li>
-          Sporcu Beslenmesi (Spor Masörü Yetiştirme Kursu, Burdur, 26 Ekim-07
-          Kasım 2021)
-        </li>
-      </ul>
-    </section>
+<section class="band zone two">
+<div><h2><span class="tr" lang="tr">Kurumsal görevler</span><span class="en" lang="en">University service</span></h2><ul class="rows"><li><strong><span class="tr" lang="tr">Burdur Mehmet Akif Ersoy Üniversitesi Araştırma Geliştirme Koordinatörlüğü</span><span class="en" lang="en">Burdur Mehmet Akif Ersoy University Research and Development Coordination</span></strong><span><span class="tr" lang="tr">Koordinatörlük Üyesi</span><span class="en" lang="en">Coordination Member</span></span></li><li><strong><span class="tr" lang="tr">Burdur Mehmet Akif Ersoy Üniversitesi Tanıtım Koordinatörlüğü</span><span class="en" lang="en">Burdur Mehmet Akif Ersoy University Promotion Coordination</span></strong><span><span class="tr" lang="tr">Koordinatörlük Üyesi</span><span class="en" lang="en">Coordination Member</span></span></li><li><strong><span class="tr" lang="tr">MAKÜ Kariyer Geliştirme UAM Merkezi</span><span class="en" lang="en">MAKÜ Career Development Application and Research Centre</span></strong><span><span class="tr" lang="tr">Merkez Temsilcisi</span><span class="en" lang="en">Centre Representative</span></span></li><li><strong><span class="tr" lang="tr">Beden Eğitimi ve Spor Öğretmenliği Bölümü Birim Akademik Teşvik Başvuru ve İnceleme Komisyonu</span><span class="en" lang="en">Department of Physical Education and Sports Teaching, Academic Incentive Application and Review Committee</span></strong><span><span class="tr" lang="tr">Komisyon Üyesi</span><span class="en" lang="en">Committee Member</span></span></li><li><strong><span class="tr" lang="tr">Spor Bilimleri Fakültesi Birim Kalite Komisyonu</span><span class="en" lang="en">Faculty of Sports Sciences Quality Committee</span></strong><span><span class="tr" lang="tr">Komisyon Üyesi</span><span class="en" lang="en">Committee Member</span></span></li><li><strong><span class="tr" lang="tr">Spor Bilimleri Fakültesi Performans Ölçme ve Değerlendirme Çalışma Grubu</span><span class="en" lang="en">Faculty of Sports Sciences Performance Measurement and Evaluation Working Group</span></strong><span><span class="tr" lang="tr">Grup Üyesi</span><span class="en" lang="en">Group Member</span></span></li><li><strong><span class="tr" lang="tr">Spor Bilimleri Fakültesi Fizyoterapi ve Ergojenik Yardımcılar Çalışma Grubu</span><span class="en" lang="en">Faculty of Sports Sciences Physiotherapy and Ergogenic Aids Working Group</span></strong><span><span class="tr" lang="tr">Grup Üyesi</span><span class="en" lang="en">Group Member</span></span></li><li><strong><span class="tr" lang="tr">Spor Bilimleri Fakültesi Web Sitesi</span><span class="en" lang="en">Faculty of Sports Sciences Website</span></strong><span><span class="tr" lang="tr">Web Sayfası Yöneticisi</span><span class="en" lang="en">Web Page Administrator</span></span></li><li><strong><span class="tr" lang="tr">Burdur Mehmet Akif Ersoy Üniversitesi Spor Bilimleri Dergisi</span><span class="en" lang="en">Burdur Mehmet Akif Ersoy University Journal of Sports Sciences</span></strong><span><span class="tr" lang="tr">Sekreterya</span><span class="en" lang="en">Secretary</span></span></li><li><strong><span class="tr" lang="tr">Burdur Mehmet Akif Ersoy Üniversitesi Girişimsel Olmayan Klinik Araştırmalar Etik Kurulu</span><span class="en" lang="en">Burdur Mehmet Akif Ersoy University Non-Interventional Clinical Research Ethics Committee</span></strong><span><span class="tr" lang="tr">Web Sayfası Yöneticisi</span><span class="en" lang="en">Web Page Administrator</span></span></li></ul></div>
+<div><h2><span class="tr" lang="tr">Sertifikalar</span><span class="en" lang="en">Certificates</span></h2><ul class="rows"><li><strong>Absolute Speed</strong><span>EXOS, <span class="tr" lang="tr">ABD</span><span class="en" lang="en">USA</span></span></li><li><strong>Faster, Higher, Stronger</strong><span>The International Olympic Committee, <span class="tr" lang="tr">İsviçre</span><span class="en" lang="en">Switzerland</span></span></li><li><strong>Exercise Physiology – The Body in Motion</strong><span>The International Olympic Committee, <span class="tr" lang="tr">İsviçre</span><span class="en" lang="en">Switzerland</span></span></li><li><strong>Recover Quicker, Perform Better</strong><span>The International Olympic Committee, <span class="tr" lang="tr">İsviçre</span><span class="en" lang="en">Switzerland</span></span></li><li><strong>Strength &amp; Conditioning Pre-Level 2</strong><span>World Rugby Federation, <span class="tr" lang="tr">İrlanda</span><span class="en" lang="en">Ireland</span></span></li><li><strong>Football Medicine</strong><span>FIFA, <span class="tr" lang="tr">İsviçre</span><span class="en" lang="en">Switzerland</span></span></li></ul><h2 style="margin-top:48px"><span class="tr" lang="tr">Başarılar</span><span class="en" lang="en">Achievements</span></h2><ul class="rows"><li><strong><span class="tr" lang="tr">İkincilik</span><span class="en" lang="en">Second</span></strong><span><span class="tr" lang="tr">Sakarya Üniversitesi Beden Eğitimi ve Spor Öğretmenliği Bölümü</span><span class="en" lang="en">Sakarya University, Department of Physical Education and Sports Teaching</span></span></li><li><strong><span class="tr" lang="tr">Yarı Finalist</span><span class="en" lang="en">Semi-finalist</span></strong><span><span class="tr" lang="tr">Türkiye Vücut Geliştirme ve Fitness Avrupa Şampiyonası Seçmeleri Atletik Fizik</span><span class="en" lang="en">Türkiye Selections for the European Bodybuilding and Fitness Championship, Athletic Physique</span></span></li><li><strong><span class="tr" lang="tr">Altıncılık</span><span class="en" lang="en">Sixth</span></strong><span><span class="tr" lang="tr">Ajax Future Cup</span><span class="en" lang="en">Ajax Future Cup</span>, Beşiktaş J.K.</span></li><li><strong><span class="tr" lang="tr">Türkiye Üçüncüsü</span><span class="en" lang="en">Third in Türkiye</span></strong><span><span class="tr" lang="tr">Nike Premier Cup</span><span class="en" lang="en">Nike Premier Cup</span>, Beşiktaş J.K.</span></li><li><strong><span class="tr" lang="tr">Türkiye İkincisi</span><span class="en" lang="en">Second in Türkiye</span></strong><span><span class="tr" lang="tr">Akademi Ligi U-15</span><span class="en" lang="en">Academy League U-15</span>, Beşiktaş J.K.</span></li><li><strong><span class="tr" lang="tr">Türkiye Şampiyonu</span><span class="en" lang="en">Champion in Türkiye</span></strong><span><span class="tr" lang="tr">Akademi Ligi U-14</span><span class="en" lang="en">Academy League U-14</span>, Beşiktaş J.K.</span></li></ul></div>
+</section>
 
-    <section class="section">
-      <h2 data-key="certificates_heading">Uluslararası Sertifikalar</h2>
-      <ul>
-        <li>Absolute Speed / EXOS (Amerika)</li>
-        <li>
-          Faster, Higher, Stronger / The International Olympic Committee
-          (İsviçre)
-        </li>
-        <li>
-          Exercise Physiology – The Body in Motion / The International Olympic
-          Committee (İsviçre)
-        </li>
-        <li>
-          Recover Quicker, Perform Better / The International Olympic Committee
-          (İsviçre)
-        </li>
-        <li>
-          Strength & Conditioning Pre-Level 2 / World Rugby Federation (İrlanda)
-        </li>
-        <li>Football Medicine / FIFA (İsviçre)</li>
-      </ul>
-    </section>
-
-    <section class="section">
-      <h2 data-key="achievements_heading">Başarılar</h2>
-      <ul data-key="achievements_list">
-        <li>SAÜ Beden Eğitimi ve Spor Öğretmenliği Bölümü (İkincisi)</li>
-        <li>
-          Türkiye Vücut Geliştirme ve Fitness Avrupa Şampiyonası Seçmeleri
-          Atletik Fizik (Yarı Finalist)
-        </li>
-        <li>Ajax Future Cup (Altıncısı) Beşiktaş J.K.</li>
-        <li>Nike Premier Cup (Türkiye Üçüncüsü) Beşiktaş J.K.</li>
-        <li>Akademi Ligi U-15 (Türkiye İkincisi) Beşiktaş J.K.</li>
-        <li>Akademi Ligi U-14 (Türkiye Şampiyonu) Beşiktaş J.K.</li>
-      </ul>
-    </section>
-
-    <footer class="footer">
-      <ul class="social-media">
-        <li>
-          <a
-            href="https://www.linkedin.com/in/h%C3%BCseyin-%C5%9Fahin-uysal-0a4662334/"
-            class="linkedin"
-            ><i class="fa-brands fa-linkedin"></i> LinkedIn</a
-          >
-        </li>
-        <li>
-          <a
-            href="https://www.researchgate.net/profile/Huseyin-Uysal-2"
-            class="researchgate"
-            ><i class="fa-brands fa-researchgate"></i> ResearchGate</a
-          >
-        </li>
-        <li>
-          <a
-            href="https://scholar.google.com.tr/citations?user=yhHKbNYAAAAJ&hl=tr"
-            class="scholar"
-            ><i class="fa-solid fa-book"></i> Scholar</a
-          >
-        </li>
-        <li>
-          <a href="https://www.instagram.com/hsahinuysal/" class="instagram"
-            ><i class="fa-brands fa-instagram"></i> Instagram</a
-          >
-        </li>
-      </ul>
-      <p data-key="footer_copy">&copy; 2024 Hüseyin Şahin Uysal</p>
-    </footer>
-
-    <div>
-      <div class="wave"></div>
-      <div class="wave"></div>
-      <div class="wave"></div>
-    </div>
-
-    <script>
-      const translations = {
-        header_name: { tr: "Hüseyin Şahin UYSAL", en: "Huseyin Sahin Uysal" },
-        header_title: { tr: "Doktor Öğretim Üyesi", en: "Assistant Professor" },
-        experience_heading: { tr: "Deneyim", en: "Experience" },
-        experience1_text: {
-          tr: "Burdur Mehmet Akif Ersoy Üniversitesi, Spor Bilimleri Fakültesi, Antrenörlük Eğitimi Bölümü, Doktor Öğretim Üyesi (2026-...)",
-          en: "Burdur Mehmet Akif Ersoy University, Faculty of Sports Sciences, Department of Coaching Education, Assistant Professor (2026-...)",
-        },
-        experience_text: {
-          tr: "Burdur Mehmet Akif Ersoy Üniversitesi, Spor Bilimleri Fakültesi, Beden Eğitimi ve Spor Bölümü, Araştırma Görevlisi (2020-2026)",
-          en: "Burdur Mehmet Akif Ersoy University, Faculty of Sports Sciences, Department of Physical Education and Sport, Research Assistant (2020-2026)",
-        },
-        experience_limerick: {
-          tr: "Limerick Üniversitesi, Spor ve İnsan Performansı Araştırma Merkezi, Araştırmacı Üye (2025-...)",
-          en: "University of Limerick, Sport and Human Performance Research Centre, Affliate Member (2025-...)",
-        },
-        editorial_heading: {
-          tr: "Editöryal Görevler",
-          en: "Editorial Roles",
-        },
-        editorial_list: {
-          tr: `
-            <li>BMC Sports Science Medicine and Rehabilitation (SCIE-Q1), Yayın Kurulu Üyeliği</li>            
-            <li>PLOS One (SCIE-Q2), Yayın Kurulu Üyeliği</li>            
-            <li>SAGE-Advances in Rehabilitation Science and Practice (ESCI), Yayın Kurulu Üyeliği</li>
-            <li>Burdur Mehmet Akif Ersoy Üniversitesi Spor Bilimleri Dergisi, Yardımcı Editör</li>
-            <li>Journal of Coaching and Sports Science (Scopus), Yayın Kurulu Üyeliği</li>
-            <li>Taylor Francis-Journal for the Study of Sports and Athletes in Education (ESCI), Yayın Kurulu Üyeliği</li>
-          `,
-          en: `
-            <li>BMC Sports Science Medicine and Rehabilitation (SCIE-Q1), Editorial Board Member</li> 
-            <li>PLOS One (SCIE-Q2), Editorial Board Member</li> 
-            <li>SAGE-Advances in Rehabilitation Science and Practice (ESCI), Editorial Board Member</li>
-            <li>Burdur Mehmet Akif Ersoy University Journal of Sports Sciences, Associate Editor</li>
-            <li>Journal of Coaching and Sports Science (Scopus), Editorial Board Member</li>
-            <li>Taylor Francis-Journal for the Study of Sports and Athletes in Education (ESCI), Editorial Board Member</li>
-          `,
-        },
-        editorial_item_1: {
-          tr: "BMC Sports Science Medicine and Rehabilitation (SCIE-Q1), Yayın Kurulu Üyeliği",
-          en: "BMC Sports Science Medicine and Rehabilitation (SCIE-Q1), Editorial Board Member",
-        },
-        editorial_item_2: {
-          tr: "PLOS One (SCIE-Q2), Yayın Kurulu Üyeliği",
-          en: "PLOS One (SCIE-Q2), Editorial Board Member",
-        },
-        editorial_item_3: {
-          tr: "SAGE-Advances in Rehabilitation Science and Practice (ESCI), Yayın Kurulu Üyeliği",
-          en: "SAGE-Advances in Rehabilitation Science and Practice (ESCI), Editorial Board Member",
-        },
-        editorial_item_4: {
-          tr: "Burdur Mehmet Akif Ersoy Üniversitesi Spor Bilimleri Dergisi, Yardımcı Editör",
-          en: "Burdur Mehmet Akif Ersoy University Journal of Sports Sciences, Associate Editor",
-        },
-        editorial_item_5: {
-          tr: "Journal of Coaching and Sports Science (Scopus), Yayın Kurulu Üyeliği",
-          en: "Journal of Coaching and Sports Science (Scopus), Editorial Board Member",
-        },
-        education_heading: { tr: "Eğitim Bilgileri", en: "Education" },
-        education_list: {
-          tr: `
-            <li>Burdur Mehmet Akif Ersoy Üniversitesi, Beden Eğitimi ve Spor Öğretimi Doktora (2021-2025)</li>
-            <li>Afyon Kocatepe Üniversitesi, Bilgisayar Programcılığı Ön Lisans (2022-2024)</li>
-            <li>Burdur Mehmet Akif Ersoy Üniversitesi, Beden Eğitimi ve Spor Öğretimi Yüksek Lisans (2019-2021)</li>
-            <li>Sakarya Üniversitesi, Spor Bilimleri Fakültesi, Beden Eğitimi ve Spor Öğretmenliği Bölümü (2015-2019)</li>
-          `,
-          en: `
-            <li>Burdur Mehmet Akif Ersoy University, Doctorate in Physical Education and Sport Teaching (2021-2025)</li>
-            <li>Afyon Kocatepe University, Associate Degree in Computer Programming (2022-2024)</li>
-            <li>Burdur Mehmet Akif Ersoy University, Master's in Physical Education and Sport Teaching (2019-2021)</li>
-            <li>Sakarya University, Bachelor's in Physical Education and Sports Teaching (2015-2019)</li>
-          `,
-        },
-        contact_heading: {
-          tr: "İletişim Bilgileri",
-          en: "Contact Information",
-        },
-        scientific_heading: {
-          tr: "Bilimsel Faaliyetler",
-          en: "Scientific Activities",
-        },
-        national_articles: {
-          tr: "Makaleler (Ulusal)",
-          en: "Articles (National)",
-        },
-        international_articles: {
-          tr: "Makaleler (Uluslararası)",
-          en: "Articles (International)",
-        },
-        books_and_chapters: {
-          tr: "Kitap ve Kitap Bölümleri",
-          en: "Books and Book Chapters",
-        },
-        conference_papers: {
-          tr: "Bildiriler (Ulusal ve Uluslararası)",
-          en: "Conference Papers (National & International)",
-        },
-        projects: {
-          tr: "Projeler",
-          en: "Projects",
-        },
-        peer_review_heading: { tr: "Hakemlikler", en: "Peer Review" },
-        education_roles_heading: {
-          tr: "Görevler-Verdiği Eğitimler",
-          en: "Roles & Trainings Given",
-        },
-        faculty_roles_heading: { tr: "Fakülte Görevleri", en: "Faculty Roles" },
-        faculty_roles_list: {
-          tr: `
-            <li>Burdur Mehmet Akif Ersoy Üniversitesi Araştırma Geliştirme Koordinatörlüğü (Koordinatörlük Üyesi) </li>
-            <li>Burdur Mehmet Akif Ersoy Üniversitesi Tanıtım Koordinatörlüğü (Koordinatörlük Üyesi) </li>
-            <li>MAKÜ Kariyer Geliştirme UAM Merkezi (Merkez Temsilcisi)</li>
-            <li>Beden Eğitimi ve Spor Öğretmenliği Bölümü Birim Akademik Teşvik Başvuru ve İnceleme Komisyonu (Komisyon Üyesi)</li>
-            <li>Spor Bilimleri Fakültesi Birim Kalite Komisyonu (Komisyon Üyesi)</li>
-            <li>Spor Bilimleri Fakültesi Performans Ölçme ve Değerlendirme Çalışma Grubu (Grup Üyesi)</li>
-            <li>Spor Bilimleri Fakültesi Fizyoterapi ve Ergojenik Yardımcılar Çalışma Grubu (Grup Üyesi)</li>
-            <li>Spor Bilimleri Fakültesi Web Sitesi (Web Sayfası Yöneticisi)</li>
-            <li>Burdur Mehmet Akif Ersoy Üniversitesi Spor Bilimleri Dergisi (Sekreterya)</li>
-            <li>Burdur Mehmet Akif Ersoy Üniversitesi Girişimsel Olmayan Klinik Araştırmalar Etik Kurulu (Web Sayfası Yöneticisi)</li>
-          `,
-          en: `
-            <li>Burdur Mehmet Akif Ersoy University Research and Development Coordination (Coordination Member) </li>
-            <li>Burdur Mehmet Akif Ersoy University Promotion Coordination (Coordination Member) </li>
-            <li>MAKÜ Career Development UAM Center (Central Representative)</li>
-            <li>Department of Physical Education and Sports Teaching, Academic Incentive Application and Review Committee (Committee Member)</li>
-            <li>Faculty of Sports Sciences Quality Committee (Committee Member)</li>
-            <li>Faculty of Sports Sciences Performance Measurement and Evaluation Working Group (Group Member)</li>
-            <li>Faculty of Sports Sciences Physiotherapy and Ergogenic Aids Working Group (Group Member)</li>
-            <li>Faculty Website Manager (Web Page Administrator)</li>
-            <li>Burdur Mehmet Akif Ersoy University Journal of Sports Sciences (Secretary)</li>
-            <li>Burdur Mehmet Akif Ersoy University Non-Interventional Clinical Research Ethics Committee (Web Page Administrator)</li>
-          `,
-        },
-        trainings_heading: { tr: "Verdiği Eğitimler", en: "Trainings Given" },
-        trainings_list: {
-          tr: `
-            <li>
-              Antrenman Metotlarında Güncel Yaklaşımlar (Türkiye Futbol Federasyonu Isparta-Burdur Sürekli Antrenör Gelişim Semineri, Isparta, 5 Ağustos 2021)
-            </li>
-            <li>
-              Okullarda Hareketlilik (Gençlik Destek Projeleri Programı, Ercan Akın Lisesi, Burdur, 17 Aralık 2021)
-            </li>
-            <li>
-              Sporcu Beslenmesi ve Sporcu Performans Ölçümü (Türkiye Hentbol Federasyonu U16 Kız Milli Hentbol Takımı Test Ölçü, Burdur, 9 Haziran 2022)
-            </li>
-            <li>
-              Hentbol Hakem ve Gözlemci Semineri Mekik Testi (Türkiye Hentbol Federasyonu, Burdur, 9 Haziran 2022)
-            </li>
-            <li>
-              Futbolda RAMP Protokolü ve Uygulamaları (Türkiye Futbol Federasyonu Isparta-Burdur Sürekli Antrenör Gelişim Semineri, Isparta, 24 Aralık 2022)
-            </li>
-            <li>
-              Futbolda Maksimal Aerobik Hız Antrenmanı (Türkiye Futbol Federasyonu Isparta-Burdur Sürekli Antrenör Gelişim Semineri, Isparta, 24 Aralık 2022)
-            </li>
-            <li>
-              Hıza Dayalı Kuvvet Antrenmanı (Türkiye Futbol Federasyonu Isparta-Burdur Sürekli Antrenör Gelişim Semineri, Isparta, 13 Mayıs 2023)
-            </li>
-            <li>
-              Performans Ölçümünde Mobil Uygulama Kullanımı (Türkiye Futbol Federasyonu Isparta-Burdur Sürekli Antrenör Gelişim Semineri, Isparta, 13 Mayıs 2023)
-            </li>
-            <li>
-              Futbolda Performans Testlerinin Uygulanması ve Değerlendirilmesi İçin SPOTY Paketinin Kullanımı (Türkiye Futbol Federasyonu Isparta-Burdur Sürekli Antrenör Gelişim Semineri, Isparta, 9 Haziran 2023)
-            </li>
-            <li>
-              Sporcu Beslenmesi (Spor Masörü Yetiştirme Kursu, Burdur, 26 Ekim-07 Kasım 2021)
-            </li>
-          `,
-          en: `
-            <li>
-              Current Approaches in Training Methods (Turkish Football Federation, Isparta-Burdur Continuous Coach Development Seminar, Isparta, August 5, 2021)
-            </li>
-            <li>
-              Mobility in Schools (Youth Support Projects Program, Ercan Akin High School, Burdur, December 17, 2021)
-            </li>
-            <li>
-              Athlete Nutrition and Performance Measurement (Turkish Handball Federation U16 Girls National Handball Team Test, Burdur, June 9, 2022)
-            </li>
-            <li>
-              Handball Referee and Observer Seminar – Sit-up Test (Turkish Handball Federation, Burdur, June 9, 2022)
-            </li>
-            <li>
-              RAMP Protocol in Football and Its Applications (Turkish Football Federation, Isparta-Burdur Continuous Coach Development Seminar, Isparta, December 24, 2022)
-            </li>
-            <li>
-              Maximum Aerobic Speed Training in Football (Turkish Football Federation, Isparta-Burdur Continuous Coach Development Seminar, Isparta, December 24, 2022)
-            </li>
-            <li>
-              Speed-based Strength Training (Turkish Football Federation, Isparta-Burdur Continuous Coach Development Seminar, Isparta, May 13, 2023)
-            </li>
-            <li>
-              Use of Mobile Applications in Performance Measurement (Turkish Football Federation, Isparta-Burdur Continuous Coach Development Seminar, Isparta, May 13, 2023)
-            </li>
-            <li>
-              Use of SPOTY Package for Application and Evaluation of Performance Tests in Football (Turkish Football Federation, Isparta-Burdur Continuous Coach Development Seminar, Isparta, June 9, 2023)
-            </li>
-            <li>
-              Athlete Nutrition (Sports Masseur Training Course, Burdur, October 26–November 07, 2021)
-            </li>
-          `,
-        },
-        certificates_heading: {
-          tr: "Uluslararası Sertifikalar",
-          en: "International Certificates",
-        },
-        achievements_heading: { tr: "Başarılar", en: "Achievements" },
-        achievements_list: {
-          tr: `
-            <li>SAÜ Beden Eğitimi ve Spor Öğretmenliği Bölümü (İkincisi)</li>
-            <li>Türkiye Vücut Geliştirme ve Fitness Avrupa Şampiyonası Seçmeleri Atletik Fizik (Yarı Finalist)</li>
-            <li>Ajax Future Cup (Altıncısı) Beşiktaş J.K.</li>
-            <li>Nike Premier Cup (Türkiye Üçüncüsü) Beşiktaş J.K.</li>
-            <li>Akademi Ligi U-15 (Türkiye İkincisi) Beşiktaş J.K.</li>
-            <li>Akademi Ligi U-14 (Türkiye Şampiyonu) Beşiktaş J.K.</li>
-          `,
-          en: `
-            <li>SAÜ Department of Physical Education and Sports Teaching (Second)</li>
-            <li>European Bodybuilding and Fitness Championship Selections Athletic Physique (Semi-finalist)</li>
-            <li>Ajax Future Cup (Third Place) Beşiktaş J.K.</li>
-            <li>Nike Premier Cup (Third in Turkey) Beşiktaş J.K.</li>
-            <li>Academy League U-15 (Second in Turkey) Beşiktaş J.K.</li>
-            <li>Academy League U-14 (Champion in Turkey) Beşiktaş J.K.</li>
-          `,
-        },
-        footer_copy: {
-          tr: "&copy; 2024 Hüseyin Şahin Uysal",
-          en: "&copy; 2024 Huseyin Sahin Uysal",
-        },
-      };
-
-      function setLanguage(lang) {
-        document.querySelectorAll("[data-key]").forEach((el) => {
-          const key = el.getAttribute("data-key");
-          if (translations[key] && translations[key][lang]) {
-            // Eğer çeviri HTML içeriyorsa innerHTML kullanıyoruz.
-            el.innerHTML = translations[key][lang];
-          }
-        });
-        document.querySelectorAll(".lang-btn").forEach((btn) => {
-          btn.classList.toggle(
-            "active",
-            btn.getAttribute("data-lang") === lang,
-          );
-        });
-      }
-
-      document.getElementById("btn-tr").addEventListener("click", () => {
-        setLanguage("tr");
-      });
-
-      document.getElementById("btn-en").addEventListener("click", () => {
-        setLanguage("en");
-      });
-
-      document.addEventListener("DOMContentLoaded", () => {
-        setLanguage("tr");
-      });
+<section class="band contact" id="contact">
+<h2><span class="tr" lang="tr">İletişim</span><span class="en" lang="en">Contact</span></h2>
+<dl><div><dt><span class="tr" lang="tr">E-posta</span><span class="en" lang="en">Email</span></dt><dd><a href="mailto:hsuysal@mehmetakif.edu.tr">hsuysal@mehmetakif.edu.tr</a></dd></div><div><dt><span class="tr" lang="tr">Telefon</span><span class="en" lang="en">Phone</span></dt><dd><a href="tel:+902482131425">+90 248 213 14 25</a></dd></div><div><dt><span class="tr" lang="tr">Adres</span><span class="en" lang="en">Address</span></dt><dd>Antalya Burdur Yolu, 15030 Yakaköy, Burdur Merkez/Burdur</dd></div></dl>
+<div class="social"><a href="https://scholar.google.com.tr/citations?user=yhHKbNYAAAAJ&amp;hl=tr">Google Scholar</a><a href="https://www.researchgate.net/profile/Huseyin-Uysal-2">ResearchGate</a><a href="https://www.linkedin.com/in/h%C3%BCseyin-%C5%9Fahin-uysal-0a4662334/">LinkedIn</a><a href="https://www.instagram.com/hsahinuysal/">Instagram</a></div>
+</section>
+</main>
+<footer>© 2026 Hüseyin Şahin Uysal</footer>
+<script>
+{
+const $=i=>document.getElementById(i),q=$('q'),types=[...$('types').children],items=[...document.querySelectorAll('#list li')];
+// Türkçe karakterleri sadeleştirir: "sicrama" yazınca "sıçrama" da bulunur.
+const norm=s=>s.toLocaleLowerCase('tr').normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ı/g,'i').replace(/\s+/g,' ');
+const text=items.map(e=>norm(e.textContent+' '+e.closest('.yr').firstChild.textContent));
+let type='';
+const filter=()=>{
+  const words=norm(q.value).trim().split(' ');let n=0;
+  items.forEach((e,i)=>{const ok=(!type||e.dataset.t===type)&&words.every(w=>text[i].includes(w));e.hidden=!ok;n+=ok});
+  document.querySelectorAll('#list .yr').forEach(y=>y.hidden=!y.querySelector('li:not([hidden])'));
+  const en=document.documentElement.lang==='en';
+  $('found').textContent=!type&&!q.value.trim()?'':n?(en?`${n} found`:`${n} kayıt bulundu`):(en?'No matching publications. Try another word or type.':'Eşleşen yayın yok. Başka bir kelime veya tür deneyin.');
+};
+const lang=l=>{
+  document.documentElement.lang=l;
+  for(const x of['tr','en'])$('lang-'+x).setAttribute('aria-pressed',x===l);
+  q.placeholder=l==='en'?'Search title, author or journal':'Başlık, yazar veya dergi ara';
+  q.setAttribute('aria-label',l==='en'?'Search publications':'Yayınlarda ara');
+  try{localStorage.setItem('lang',l)}catch{}
+  filter();
+};
+for(const x of['tr','en'])$('lang-'+x).addEventListener('click',()=>lang(x));
+types.forEach(b=>b.addEventListener('click',()=>{type=b.dataset.f;types.forEach(o=>o.setAttribute('aria-pressed',o===b));filter()}));
+q.addEventListener('input',filter);
+let saved;try{saved=localStorage.getItem('lang')}catch{}
+lang(saved==='en'?'en':'tr');
+}
 </script>
-
-    </script>
-  </body>
+</body>
 </html>
