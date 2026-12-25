@@ -1,0 +1,22 @@
+Kompleks antrenman, ağır bir direnç egzersizi ile balistik bir egzersizi aynı seansta birleştirir. Skuat setinin ardından yapılan squat jump buna örnektir. Balistik antrenmanda ise yalnızca patlayıcı hareketler bulunur. Peki ağır yükü seansa eklemek ek bir kazanç sağlıyor mu?
+
+## Ne incelendi?
+
+*Sports Medicine* dergisinde 2026'da yayımlanan sistematik derleme ve meta-analizde bu iki yöntem karşılaştırıldı. Analize 19 çalışma ve 537 katılımcı girdi. Katılımcılar hareketsiz bireylerden iyi antrenmanlı sporculara kadar uzanıyordu.
+
+## Kompleks antrenman nerede öne çıktı?
+
+- Bir tekrar maksimum skuat: etki büyüklüğü 1,12
+- 40 m sprint: 0,72
+- 10 m sprint: 0,67
+- Squat jump: 0,37
+
+5 m ve 20 m sprint, yön değiştirme sürati, countermovement jump ve sıçrama gücünde iki yöntem benzer gelişim sağladı.
+
+## Sahaya nasıl yansır?
+
+Hedef maksimal kuvvetse balistik çalışmanın yanına ağır yük eklemek mantıklı görünüyor. 7,5 haftadan uzun programlarda kompleks antrenmanın etkisi daha yüksekti, bu yüzden birkaç haftalık bir blokla karar vermek erken olabilir.
+
+Kanıtın kesinliği squat jump için düşük, diğer tüm sonuçlar için çok düşük bulundu. Etki büyüklüklerini kesin bir reçete gibi okumamak gerekir.
+
+**Kaynak:** Thapa, R. K., Bagchi, A., Uysal, H. Ş., Talukdar, K., Afonso, J., & Ramirez-Campillo, R. (2026). Effects of Complex Training Versus Ballistic Training on Physical Fitness Abilities of Athletes and Healthy Individuals. *Sports Medicine*, 56(5), 1213-1234. [doi.org/10.1007/s40279-026-02395-7](https://doi.org/10.1007/s40279-026-02395-7)

@@ -1,0 +1,18 @@
+[
+  {
+    "dosya": "kompleks-mi-balistik-mi.txt",
+    "baslik": "Kompleks antrenman mı, balistik antrenman mı?",
+    "tarih": "2026-12-25",
+    "kategori": "Antrenman",
+    "ozet": "19 çalışma ve 537 katılımcının verisi, maksimal kuvvet ve bazı sprint mesafelerinde kompleks antrenmanı öne çıkarıyor. Kanıtın kesinliği ise düşük.",
+    "taslak": true
+  },
+  {
+    "dosya": "sistematik-derleme-ve-meta-analiz.txt",
+    "baslik": "Sistematik derleme ile meta-analiz aynı şey mi?",
+    "tarih": "2026-12-25",
+    "kategori": "Sistematik derleme",
+    "ozet": "Biri soruyu yanıtlama yöntemi, diğeri istatistiksel bir araç. İkisini ayırmak, bir derlemeyi okurken neye bakacağınızı da belirler.",
+    "taslak": true
+  }
+]
